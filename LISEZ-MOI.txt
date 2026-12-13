@@ -1,0 +1,25 @@
+GESTION FERME — VERSION HORS LIGNE
+===================================
+
+Vos données sont enregistrées UNIQUEMENT dans votre téléphone. Il n'y a ni internet, ni compte, ni IA.
+Ce dossier ne contient aucune de vos données : elles sont dans le fichier Gestion-Ferme-donnees-depart.json (envoyé à part).
+
+INSTALLER L'APPLICATION AVEC UNE ICÔNE (Android, Chrome)
+1. Une seule fois, avec internet : mettez ce dossier sur GitHub Pages (gratuit).
+   - Créez un compte sur github.com, puis un nouveau dépôt (Repository), par exemple « ferme ».
+   - « Add file » > « Upload files » : envoyez index.html, manifest.json, sw.js, icon-192.png et icon-512.png.
+   - Settings > Pages > Branch « main » > Save. Après 1 à 2 minutes, l'adresse s'affiche (https://VOTRE-NOM.github.io/ferme/).
+2. Ouvrez cette adresse dans Chrome sur le téléphone, puis menu ⋮ > « Installer l'application » (ou « Ajouter à l'écran d'accueil »).
+3. Ouvrez l'application depuis son icône. À la première ouverture, touchez « Choisir le fichier » et choisissez Gestion-Ferme-donnees-depart.json.
+4. Ensuite, elle s'ouvre et fonctionne SANS INTERNET.
+   La page en ligne ne contient aucune donnée : quelqu'un qui l'ouvrirait verrait une application vide.
+
+SANS RIEN METTRE EN LIGNE (plus simple, mais pas d'icône)
+- Copiez index.html et Gestion-Ferme-donnees-depart.json dans le téléphone (dossier Téléchargements).
+- Ouvrez index.html avec Chrome (depuis l'application Fichiers), puis chargez le fichier de données.
+- Certains téléphones refusent d'ouvrir les fichiers .html de cette façon : utilisez alors la méthode avec icône.
+
+TRÈS IMPORTANT : LA SAUVEGARDE
+- Chaque semaine : Réglages > « Sauvegarder et envoyer », vers Google Drive, un e-mail ou WhatsApp à vous-même.
+- Si le téléphone est perdu, ou si les données de Chrome sont effacées, utilisez Réglages > « Restaurer une sauvegarde ».
+- Ne videz pas les données ni le cache de Chrome pour ce site.

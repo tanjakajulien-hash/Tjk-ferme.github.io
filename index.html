@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestion Ferme</title>
+<meta name="theme-color" content="#1c7a4a">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj4KICA8Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijk2IiBmaWxsPSIjMWM3YTRhIi8+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI4OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjZkNzdhIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTI4IDE1MCBRMTAwIDEyOCAxNzIgMTUwIEwxNzIgMTYwIFExMDAgMTk2IDI4IDE2MCBaIiBmaWxsPSIjMTY1ZjM5Ii8+CiAgPCEtLSBwb3VsZSAtLT4KICA8cGF0aCBkPSJNNzIgMTE4IFE1MiA4NiA2NiA2NiBRNzQgOTAgOTIgOTggWiIgZmlsbD0iIzhhM2QxNyIvPgogIDxwYXRoIGQ9Ik03OCAxMTIgUTY0IDkyIDc2IDc4IFE4MiA5NiA5OCAxMDIgWiIgZmlsbD0iI2E5NDgxYiIvPgogIDxlbGxpcHNlIGN4PSIxMTQiIGN5PSIxMjIiIHJ4PSI0NCIgcnk9IjM0IiBmaWxsPSIjYzg2MzJiIi8+CiAgPGNpcmNsZSBjeD0iMTM0IiBjeT0iODAiIHI9IjIwIiBmaWxsPSIjYzg2MzJiIi8+CiAgPHBhdGggZD0iTTExOCA5NiBRMTMyIDEwNCAxNTAgOTIgTDE0NiAxMTIgUTEzMCAxMTYgMTE2IDEwOCBaIiBmaWxsPSIjYzg2MzJiIi8+CiAgPHBhdGggZD0iTTk2IDExOCBRMTE4IDEwNCAxNDAgMTIwIFExMjIgMTQwIDk4IDEzMiBaIiBmaWxsPSIjYTk0ODFiIi8+CiAgPGNpcmNsZSBjeD0iMTI4IiBjeT0iNTgiIHI9IjciIGZpbGw9IiNkOTNhMzIiLz48Y2lyY2xlIGN4PSIxMzciIGN5PSI1NiIgcj0iNy41IiBmaWxsPSIjZDkzYTMyIi8+PGNpcmNsZSBjeD0iMTQ1IiBjeT0iNjEiIHI9IjYuNSIgZmlsbD0iI2Q5M2EzMiIvPgogIDxwYXRoIGQ9Ik0xNTIgNzggTDE2NiA4NCBMMTUyIDkwIFoiIGZpbGw9IiNmMmI2MzIiLz4KICA8ZWxsaXBzZSBjeD0iMTUxIiBjeT0iOTciIHJ4PSI0LjUiIHJ5PSI3IiBmaWxsPSIjZDkzYTMyIi8+CiAgPGNpcmNsZSBjeD0iMTQxIiBjeT0iNzYiIHI9IjMuMiIgZmlsbD0iIzFkMWQxYiIvPgogIDxwYXRoIGQ9Ik0xMDQgMTU0IEwxMDIgMTY2IE0xMjAgMTU0IEwxMjIgMTY2IiBzdHJva2U9IiNmMmI2MzIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPCEtLSBsYXBpbiAtLT4KICA8ZWxsaXBzZSBjeD0iNTAiIGN5PSIxMDQiIHJ4PSI3LjUiIHJ5PSIyNCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE0IDUwIDEwNCkiIGZpbGw9IiNlZmU5ZGMiLz4KICA8ZWxsaXBzZSBjeD0iNTAiIGN5PSIxMDYiIHJ4PSIzLjUiIHJ5PSIxNiIgdHJhbnNmb3JtPSJyb3RhdGUoLTE0IDUwIDEwNikiIGZpbGw9IiNlN2E1OWMiLz4KICA8ZWxsaXBzZSBjeD0iNjciIGN5PSIxMDIiIHJ4PSI3LjUiIHJ5PSIyNSIgdHJhbnNmb3JtPSJyb3RhdGUoMTAgNjcgMTAyKSIgZmlsbD0iI2VmZTlkYyIvPgogIDxlbGxpcHNlIGN4PSI2NyIgY3k9IjEwNCIgcng9IjMuNSIgcnk9IjE3IiB0cmFuc2Zvcm09InJvdGF0ZSgxMCA2NyAxMDQpIiBmaWxsPSIjZTdhNTljIi8+CiAgPGVsbGlwc2UgY3g9IjYyIiBjeT0iMTQ2IiByeD0iMjYiIHJ5PSIxOCIgZmlsbD0iI2VmZTlkYyIvPgogIDxjaXJjbGUgY3g9IjYyIiBjeT0iMTI4IiByPSIxNyIgZmlsbD0iI2VmZTlkYyIvPgogIDxjaXJjbGUgY3g9IjY5IiBjeT0iMTI1IiByPSIyLjYiIGZpbGw9IiMxZDFkMWIiLz4KICA8Y2lyY2xlIGN4PSI3NiIgY3k9IjEzMSIgcj0iMi40IiBmaWxsPSIjZTdhNTljIi8+CiAgPCEtLSBvZXVmIC0tPgogIDxlbGxpcHNlIGN4PSIxNDYiIGN5PSIxNTIiIHJ4PSIxMSIgcnk9IjE0IiBmaWxsPSIjZmJmM2UyIiBzdHJva2U9IiNlOGQ3YjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+Cjwvc3ZnPgo=">
+<style>
+:root{
+  --bg:#f9f9f7; --card:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+  --line:#e1e0d9; --accent:#1c7a4a; --accent-ink:#fff; --accent-soft:#e3f2e9;
+  --good:#006300; --bad:#d03b3b; --warn-bg:#fff4dc; --warn-ink:#7a4f00;
+  --bad-bg:#fdeaea; --good-bg:#e7f5e7; --chip:#efeee9; --radius:12px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0d0d0d; --card:#1a1a19; --ink:#f0efec; --ink2:#c3c2b7; --muted:#898781;
+    --line:#2c2c2a; --accent:#2f9e63; --accent-ink:#fff; --accent-soft:#16301f;
+    --good:#0ca30c; --bad:#e66767; --warn-bg:#3a2e12; --warn-ink:#f5c96a;
+    --bad-bg:#3a1b1b; --good-bg:#16301a; --chip:#262624;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;gap:10px}
+header h1{font-size:17px;margin:0;font-weight:650;flex:1}
+#sync{font-size:12px;color:var(--muted)}
+main{max-width:860px;margin:0 auto;padding:14px 14px 96px}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:6;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center}
+nav button{flex:1;max-width:190px;background:none;border:0;padding:8px 2px 10px;color:var(--muted);font:inherit;font-size:12px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+nav button .ic{font-size:20px;line-height:1}
+nav button.on{color:var(--accent);font-weight:600}
+section.tab{display:none} section.tab.on{display:block}
+h2{font-size:20px;margin:4px 0 12px}
+h3{font-size:15px;margin:0 0 10px;font-weight:650}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-bottom:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.grow{flex:1}
+.muted{color:var(--muted)} .small{font-size:13px}
+.pos{color:var(--good)} .neg{color:var(--bad)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kpi .l{font-size:12px;color:var(--ink2)}
+.kpi .v{font-size:20px;font-weight:650;margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:12px;color:var(--muted);margin-top:2px}
+.kpi.hero{border-color:var(--accent);background:var(--accent-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:9px 14px;font:inherit;font-weight:550;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.danger{color:var(--bad);border-color:var(--bad)}
+.btn.sm{padding:5px 10px;font-size:13px}
+.btn:disabled{opacity:.5;cursor:default}
+.link{background:none;border:0;color:var(--accent);font:inherit;cursor:pointer;padding:0}
+label.fld{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--ink2)}
+input,select,textarea{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:0;width:100%}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.full{grid-column:1/-1}
+@media (max-width:520px){ .grid3{grid-template-columns:1fr 1fr} }
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--ink2);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl-wrap{overflow-x:auto}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--ink2);white-space:nowrap}
+.badge.bad{background:var(--bad-bg);color:var(--bad)}
+.badge.warn{background:var(--warn-bg);color:var(--warn-ink)}
+.badge.good{background:var(--good-bg);color:var(--good)}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:10px;padding:10px 12px;font-size:13px;margin-bottom:12px}
+.note.info{background:var(--chip);color:var(--ink2)}
+.note.err{background:var(--bad-bg);color:var(--bad)}
+.empty{color:var(--muted);text-align:center;padding:16px 8px;font-size:14px}
+.todo{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.todo:last-child{border-bottom:0}
+.todo .ic{font-size:20px;line-height:1.2}
+.todo .t{font-weight:600}
+.todo .d{font-size:13px;color:var(--ink2)}
+.bar{height:8px;background:var(--chip);border-radius:99px;overflow:hidden;margin:6px 0 2px}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.calc{font-size:13px;color:var(--ink2);background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:8px 10px;margin-top:8px}
+.calc table td{padding:3px 4px;border:0;font-size:13px}
+details summary{cursor:pointer;color:var(--accent);font-size:13px;margin-top:6px}
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:none;align-items:flex-end;justify-content:center}
+.modal-bg.on{display:flex}
+.modal{background:var(--card);width:100%;max-width:560px;max-height:90vh;overflow:auto;border-radius:16px 16px 0 0;padding:18px}
+@media (min-width:600px){ .modal-bg{align-items:center} .modal{border-radius:16px} }
+#toast{pointer-events:none;position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:14px;z-index:30;display:none;max-width:90vw}
+.hidden{display:none!important}
+.filebtn{position:relative;overflow:hidden}
+.filebtn input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px;margin-right:6px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.prog td input,.prog td select{padding:6px 7px;font-size:14px}
+.big{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+.sub{font-size:13px;color:var(--ink2)}
+.sep{height:1px;background:var(--line);margin:12px 0}
+</style>
+</head>
+<body>
+<header><span style="width:34px;height:34px;flex:none"><svg width="34" height="34" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"> <circle cx="100" cy="100" r="96" fill="#1c7a4a"/> <circle cx="100" cy="100" r="88" fill="none" stroke="#f6d77a" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/> <path d="M28 150 Q100 128 172 150 L172 160 Q100 196 28 160 Z" fill="#165f39"/> <path d="M72 118 Q52 86 66 66 Q74 90 92 98 Z" fill="#8a3d17"/> <path d="M78 112 Q64 92 76 78 Q82 96 98 102 Z" fill="#a9481b"/> <ellipse cx="114" cy="122" rx="44" ry="34" fill="#c8632b"/> <circle cx="134" cy="80" r="20" fill="#c8632b"/> <path d="M118 96 Q132 104 150 92 L146 112 Q130 116 116 108 Z" fill="#c8632b"/> <path d="M96 118 Q118 104 140 120 Q122 140 98 132 Z" fill="#a9481b"/> <circle cx="128" cy="58" r="7" fill="#d93a32"/><circle cx="137" cy="56" r="7.5" fill="#d93a32"/><circle cx="145" cy="61" r="6.5" fill="#d93a32"/> <path d="M152 78 L166 84 L152 90 Z" fill="#f2b632"/> <ellipse cx="151" cy="97" rx="4.5" ry="7" fill="#d93a32"/> <circle cx="141" cy="76" r="3.2" fill="#1d1d1b"/> <path d="M104 154 L102 166 M120 154 L122 166" stroke="#f2b632" stroke-width="4" stroke-linecap="round"/> <ellipse cx="50" cy="104" rx="7.5" ry="24" transform="rotate(-14 50 104)" fill="#efe9dc"/> <ellipse cx="50" cy="106" rx="3.5" ry="16" transform="rotate(-14 50 106)" fill="#e7a59c"/> <ellipse cx="67" cy="102" rx="7.5" ry="25" transform="rotate(10 67 102)" fill="#efe9dc"/> <ellipse cx="67" cy="104" rx="3.5" ry="17" transform="rotate(10 67 104)" fill="#e7a59c"/> <ellipse cx="62" cy="146" rx="26" ry="18" fill="#efe9dc"/> <circle cx="62" cy="128" r="17" fill="#efe9dc"/> <circle cx="69" cy="125" r="2.6" fill="#1d1d1b"/> <circle cx="76" cy="131" r="2.4" fill="#e7a59c"/> <ellipse cx="146" cy="152" rx="11" ry="14" fill="#fbf3e2" stroke="#e8d7b5" stroke-width="1.5"/> </svg></span><h1>Gestion Ferme</h1><span id="sync">Connexion…</span></header>
+<main>
+  <div id="globalNote"></div>
+
+  <!-- ================= ACCUEIL ================= -->
+  <section class="tab on" id="tab-accueil">
+    <div class="card"><h3>📋 À faire</h3><div id="todo"></div></div>
+    <div class="card"><h3>🐇 Lapins</h3><div id="homeLapins"></div></div>
+    <div class="card"><h3>🐔 Poules Kombo</h3><div id="homePondeuses"></div></div>
+  </section>
+
+  <!-- ================= LAPINS ================= -->
+  <section class="tab" id="tab-lapins">
+    <div class="row" style="margin-bottom:10px"><h2 class="grow" style="margin:0">Lapins</h2><button class="btn primary" id="porteeAdd">➕ Nouvelle portée</button></div>
+    <div class="card" id="lapinPlan"></div>
+    <div class="card" id="lapines"></div>
+    <div class="note info" id="lapinParams"></div>
+    <h3 style="margin:16px 0 10px">🐇 Portées en élevage</h3>
+    <div id="portees"></div>
+  </section>
+
+  <!-- ================= PONDEUSES ================= -->
+  <section class="tab" id="tab-pondeuses">
+    <div class="row" style="margin-bottom:10px"><h2 class="grow" style="margin:0">Poules Kombo LFL</h2><button class="btn primary" id="lotAdd">➕ Nouveau lot</button></div>
+    <div id="lots"></div>
+    <div class="card" id="ration"></div>
+    <div class="card" id="komboGuide"></div>
+    <div class="card">
+      <h3>🌾 Provende</h3>
+      <div id="provendeInfo"></div>
+      <div class="sep"></div>
+      <div class="grid3">
+        <label class="fld">Date d'achat<input type="date" id="pvDate"></label>
+        <label class="fld">Quantité (kg)<input type="number" inputmode="decimal" id="pvKg"></label>
+        <label class="fld">Montant payé (Ar)<input type="number" inputmode="decimal" id="pvMontant"></label>
+      </div>
+      <div class="row" style="justify-content:flex-end;margin-top:10px"><button class="btn primary" id="pvAdd">Enregistrer l'achat</button></div>
+      <div id="pvHist" style="margin-top:10px"></div>
+    </div>
+    <div class="card">
+      <h3>🥚 Œufs ramassés</h3>
+      <p class="small muted" style="margin:0 0 8px">Facultatif : notez le nombre d'œufs ramassés par jour pour comparer le taux de ponte réel avec le taux prévu.</p>
+      <div class="grid3">
+        <label class="fld">Date<input type="date" id="oeDate"></label>
+        <label class="fld">Nombre d'œufs<input type="number" inputmode="numeric" id="oeNb"></label>
+        <div style="align-self:end"><button class="btn primary" id="oeAdd" style="width:100%">Enregistrer</button></div>
+      </div>
+      <div id="oeInfo" style="margin-top:10px"></div>
+    </div>
+  </section>
+
+  <!-- ================= DÉPENSES ================= -->
+  <section class="tab" id="tab-depenses">
+    <h2>Dépenses</h2>
+    <div class="card">
+      <h3>➕ Noter une dépense</h3>
+      <div class="grid2">
+        <label class="fld">Date<input type="date" id="dpDate"></label>
+        <label class="fld">Pour<select id="dpCat"><option value="poules">🐔 Poules Kombo</option><option value="lapins">🐇 Lapins</option><option value="ferme">🏠 Ferme (commun)</option></select></label>
+        <label class="fld">Quoi<input id="dpLib" list="dpSugg" placeholder="ex. semoule 15 kg, vaccin, salaire…"><datalist id="dpSugg"><option value="Provende Kombo KB10"><option value="Semoule"><option value="Vitamines"><option value="Anticoccidiose"><option value="Vaccin anti-barika"><option value="Salaires"><option value="Transport"><option value="Litière / paille"><option value="Matériel"></datalist></label>
+        <label class="fld">Montant (Ar)<input type="number" inputmode="decimal" id="dpMt"></label>
+      </div>
+      <div class="row" style="justify-content:flex-end;margin-top:10px"><button class="btn primary" id="dpAdd">Enregistrer la dépense</button></div>
+      <p class="small muted" style="margin:8px 0 0">Les achats de provende notés dans l'onglet Poules apparaissent ici automatiquement : ne les notez pas deux fois.</p>
+    </div>
+    <div class="card" id="dpSemaine"></div>
+    <div class="card" id="dpHist"></div>
+  </section>
+
+  <!-- ================= RÉGLAGES ================= -->
+  <section class="tab" id="tab-reglages">
+    <h2>Réglages</h2>
+    <div class="card">
+      <h3>💾 Sauvegarde de vos données</h3>
+      <p class="small" style="margin:0 0 8px">Vos données sont enregistrées <b>uniquement dans ce téléphone</b>, sans internet. Si le téléphone est perdu ou si les données du navigateur sont effacées, tout est perdu : faites une sauvegarde chaque semaine et gardez le fichier ailleurs (Google Drive, e-mail à vous-même, clé USB).</p>
+      <div class="small" id="sauvegardeInfo" style="margin-bottom:10px"></div>
+      <div class="row">
+        <button class="btn primary" id="svShare">📤 Sauvegarder et envoyer</button>
+        <button class="btn" id="svDl">⬇️ Enregistrer le fichier</button>
+        <span class="btn filebtn">📂 Restaurer une sauvegarde<input type="file" accept=".json,application/json" id="svIn"></span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>👷 Ferme (commun)</h3>
+      <div class="grid2">
+        <label class="fld">Salaires des employés (Ar / mois, total)<input type="number" inputmode="decimal" data-k="ferme.salaires"></label>
+      </div>
+      <p class="small muted" style="margin:8px 0 0">Les salaires sont comptés uniquement dans le coût des poules Kombo (croissance puis prix de l'œuf), à partir de l'arrivée du premier lot. Ils n'entrent pas dans le prix des lapins.</p>
+    </div>
+    <div class="card">
+      <h3>🐇 Lapins</h3>
+      <div class="grid2">
+        <label class="fld">Repas et entretien (Ar par jour)<input type="number" inputmode="decimal" data-k="lapin.coutJour"></label>
+        <label class="fld">Jours payés par semaine<input type="number" inputmode="numeric" data-k="lapin.joursSemaine"></label>
+        <label class="fld">Femelles reproductrices<input type="number" inputmode="numeric" data-k="lapin.femelles"></label>
+        <label class="fld">Mâles<input type="number" inputmode="numeric" data-k="lapin.males"></label>
+        <label class="fld">Reproduction<select data-k="lapin.modeRepro" data-str="1"><option value="groupe">Lapins en groupe (accouplements non suivis)</option><option value="controle">Saillies contrôlées (mâle présenté à chaque femelle)</option></select></label>
+        <label class="fld">Rythme (saillies contrôlées)<select data-k="lapin.rythme" data-str="1"><option value="semi">Semi-intensif : saillie 11 jours après la mise bas</option><option value="extensif">Extensif : saillie après le sevrage</option></select></label>
+        <label class="fld">Âge au sevrage (jours)<input type="number" inputmode="numeric" data-k="lapin.sevrageJours"></label>
+        <label class="fld">Objectif : lapins vendus par femelle et par an<input type="number" inputmode="numeric" data-k="lapin.vendusParFemelleAn"></label>
+        <label class="fld">Prix de vente visé par lapin (Ar)<input type="number" inputmode="decimal" data-k="lapin.prixVise"></label>
+        <label class="fld">Calcul du coût par lapin<select data-k="lapin.methodeCout" data-str="1"><option value="portee">Chaque portée paie la nourriture de ses jours d'élevage (partagée entre les portées présentes)</option><option value="regime">Réparti sur toute la production de l'année</option></select></label>
+        <label class="fld">Début de l'élevage (pour le remboursement)<input type="date" data-k="lapin.debutElevage" data-str="1"></label>
+        <label class="fld">Coût d'achat de tous les reproducteurs (Ar)<input type="number" inputmode="decimal" data-k="lapin.coutParents"></label>
+        <label class="fld">Rembourser les reproducteurs sur combien de portées<input type="number" inputmode="numeric" data-k="lapin.parentsSurPortees"></label>
+        <label class="fld">Âge de sortie par défaut (jours)<input type="number" inputmode="numeric" data-k="lapin.ageSortieJours"></label>
+        <label class="fld">Bénéfice souhaité (%)<input type="number" inputmode="decimal" data-k="lapin.margePct"></label>
+        <label class="fld">Arrondir le prix à (Ar)<input type="number" inputmode="numeric" data-k="lapin.arrondi"></label>
+      </div>
+    </div>
+    <div class="card">
+      <h3>🐔 Poules Kombo LFL</h3>
+      <div class="grid2">
+        <label class="fld">Début de ponte prévu (âge en semaines)<input type="number" inputmode="numeric" data-k="volaille.ponteDebutSem"></label>
+        <label class="fld">Vente des coqs (âge en semaines)<input type="number" inputmode="numeric" data-k="volaille.venteCoqsSem"></label>
+        <label class="fld">Prix de vente estimé d'un coq (Ar)<input type="number" inputmode="decimal" data-k="volaille.prixCoq"></label>
+        <label class="fld">Jours de vitamines après chaque vaccin<input type="number" inputmode="numeric" data-k="volaille.vitApresVaccin"></label>
+        <label class="fld">Formule : kg de semoule<input type="number" inputmode="decimal" data-k="volaille.formuleSemouleKg"></label>
+        <label class="fld">Formule : kg de provende KB10<input type="number" inputmode="decimal" data-k="volaille.formuleProvendeKg"></label>
+        <label class="fld">Dépenses mensuelles poulailler (Ar)<input type="number" inputmode="decimal" data-k="volaille.fraisMensuels"></label>
+        <label class="fld">Taux de ponte prévu (%)<input type="number" inputmode="decimal" data-k="volaille.tauxPonte"></label>
+        <label class="fld">Consommation de provende (g / poule / jour)<input type="number" inputmode="decimal" data-k="volaille.consoGJour"></label>
+        <label class="fld">Prix de la provende (Ar / kg) si aucun achat noté<input type="number" inputmode="decimal" data-k="volaille.prixKg"></label>
+        <label class="fld">Âge de réforme (semaines)<input type="number" inputmode="numeric" data-k="volaille.ageReformeSem"></label>
+        <label class="fld">Prix de revente estimé d'une poule de réforme (Ar)<input type="number" inputmode="decimal" data-k="volaille.valeurReforme"></label>
+        <label class="fld">Vaccins + vitamines par poule sur tout le cycle (Ar)<input type="number" inputmode="decimal" data-k="volaille.soinsParPoule"></label>
+        <label class="fld">Bénéfice souhaité sur l'œuf (%)<input type="number" inputmode="decimal" data-k="volaille.margePct"></label>
+        <label class="fld">Prix de vente de l'œuf pratiqué (Ar) — vide = prix conseillé<input type="number" inputmode="decimal" data-k="volaille.prixOeufPratique"></label>
+        <label class="fld">Œufs par plateau<input type="number" inputmode="numeric" data-k="volaille.oeufsPlateau"></label>
+      </div>
+    </div>
+    <div class="card">
+      <h3>📄 Fiche technique du fournisseur</h3>
+      <p class="small muted" style="margin:0 0 10px">Modifiez ici le programme de soins. (La lecture automatique d'une photo de fiche n'existe pas dans la version hors ligne.)</p>
+      <div class="row">
+        <span class="btn primary filebtn photoOnly">📷 Lire la fiche technique<input type="file" accept="image/*" multiple id="ficheIn"></span>
+        <span class="small muted" id="ficheSrc"></span>
+      </div>
+      <div id="ficheStatus" style="margin-top:10px"></div>
+      <div class="sep"></div>
+      <div class="row" style="margin-bottom:6px"><h3 class="grow" style="margin:0">Programme vaccins et vitamines</h3><button class="btn sm" id="progAdd">➕ Ligne</button></div>
+      <p class="small muted" style="margin:0 0 8px">Âge du poulet en jours (1 semaine = 7 jours). « Durée » : nombre de jours de suite. « Répéter » : tous les combien de jours (60 = tous les 2 mois), 0 = une seule fois. « Jours fixes » : pour un soin chaque semaine à jour fixe (ex. « lun », ou « mer ven sam »).</p>
+      <div class="tbl-wrap" id="progTable"></div>
+      <div class="row" style="justify-content:flex-end;margin-top:8px"><button class="btn primary" id="progSave">Enregistrer le programme</button></div>
+      <div id="consoTable" style="margin-top:10px"></div>
+    </div>
+  </section>
+</main>
+
+<nav id="nav">
+  <button data-tab="accueil" class="on"><span class="ic">📋</span>Accueil</button>
+  <button data-tab="lapins"><span class="ic">🐇</span>Lapins</button>
+  <button data-tab="pondeuses"><span class="ic">🐔</span>Poules</button>
+  <button data-tab="depenses"><span class="ic">💰</span>Dépenses</button>
+  <button data-tab="reglages"><span class="ic">⚙️</span>Réglages</button>
+</nav>
+<div class="modal-bg" id="modalBg"><div class="modal" id="modal"></div></div>
+<div id="toast"></div>
+
+<script>
+"use strict";
+const GESTATION = 31, PALPATION = 13, NID = 27;
+/* =================== État =================== */
+const DEFAULTS = {
+  ferme:{salaires:0, partLapinsPct:50},
+  lapin:{coutJour:2500, joursSemaine:6, femelles:5, males:1, rythme:"semi", sevrageJours:35, vendusParFemelleAn:25, prixVise:26000, methodeCout:"portee", modeRepro:"groupe", debutElevage:"2026-11-14", fraisMensuels:45000, coutParents:50000, parentsSurPortees:20, ageSortieJours:90, margePct:20, arrondi:500},
+  volaille:{fraisMensuels:0, tauxPonte:50, consoGJour:115, prixKg:0, ageReformeSem:72, valeurReforme:0, soinsParPoule:0, margePct:20, prixOeufPratique:0, oeufsPlateau:30, ponteDebutSem:22, venteCoqsSem:16, prixCoq:0, vitApresVaccin:3, formuleSemouleKg:15, formuleProvendeKg:10, doseVitamines:""},
+  programme:[], conso:[], ficheSource:""
+};
+const COLS = ["portees","lots","provende","soins","oeufs","lapines","depenses"];
+const S = {reg:JSON.parse(JSON.stringify(DEFAULTS)), regLoaded:false, lapines:[], portees:[], lots:[], provende:[], soins:[], oeufs:[], depenses:[], loaded:{}, db:null, sample:null, imgMax:0, tab:"accueil", progDraft:null};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = v => { const n = parseFloat(String(v ?? "").replace(/\s/g,"").replace(",",".")); return isFinite(n) ? n : 0; };
+const fmt = n => (Math.round(n||0)).toLocaleString("fr-FR").replace(/ | /g," ") + " Ar";
+const fmtN = (n,d=0) => (Math.round((n||0)*Math.pow(10,d))/Math.pow(10,d)).toLocaleString("fr-FR").replace(/ | /g," ");
+function isoDate(d){ const x = new Date(d); x.setMinutes(x.getMinutes()-x.getTimezoneOffset()); return x.toISOString().slice(0,10); }
+const today = () => isoDate(new Date());
+function addDays(iso,n){ const d = new Date(iso+"T12:00:00"); d.setDate(d.getDate()+Math.round(n)); return isoDate(d); }
+function diffDays(a,b){ return Math.round((new Date(b+"T12:00:00") - new Date(a+"T12:00:00"))/86400000); }
+function frDate(iso){ if(!iso) return ""; return new Date(iso+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"}); }
+function frDateY(iso){ if(!iso) return ""; return new Date(iso+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"}); }
+function dans(n){ return n===0 ? "aujourd'hui" : n===1 ? "demain" : n>0 ? `dans ${n} jours` : n===-1 ? "hier" : `il y a ${-n} jours`; }
+function ageTxt(j){ if(j<0) return "pas encore né"; const s=Math.floor(j/7), r=j%7; return s ? `${s} sem.${r?` ${r} j`:""}` : `${j} j`; }
+const roundUp = (v,step) => step>0 ? Math.ceil(v/step)*step : Math.ceil(v);
+const R = () => S.reg;
+
+let toastT;
+function toast(m,ms=2600){ const t=$("toast"); t.textContent=m; t.style.display="block"; clearTimeout(toastT); toastT=setTimeout(()=>t.style.display="none",ms); }
+function openModal(h){ $("modal").innerHTML=h; $("modalBg").classList.add("on"); }
+function closeModal(){ $("modalBg").classList.remove("on"); $("modal").innerHTML=""; }
+$("modalBg").addEventListener("click", e => { if(e.target.id==="modalBg") closeModal(); });
+function confirmBox(msg, ok="Supprimer"){
+  return new Promise(res => {
+    openModal(`<p style="margin:0 0 16px">${esc(msg)}</p><div class="row" style="justify-content:flex-end"><button class="btn" id="cfN">Annuler</button><button class="btn danger" id="cfY">${esc(ok)}</button></div>`);
+    $("cfN").onclick=()=>{closeModal();res(false)}; $("cfY").onclick=()=>{closeModal();res(true)};
+  });
+}
+function dbErr(e){ const c=e&&e.code;
+  if(c==="quota_exceeded") return "Espace de stockage plein.";
+  if(c==="invalid_argument") return "Vous n'avez pas le droit de modifier ces données.";
+  return "Problème de connexion : réessayez."; }
+function needDb(){ if(!S.db){ toast("Données non connectées."); return false; } return true; }
+function setGlobalNote(h,cls="note"){ $("globalNote").innerHTML = h ? `<div class="${cls}">${h}</div>` : ""; }
+function mergeReg(d){
+  const r = JSON.parse(JSON.stringify(DEFAULTS));
+  if(d){ Object.assign(r.ferme, d.ferme||{}); Object.assign(r.lapin, d.lapin||{}); Object.assign(r.volaille, d.volaille||{});
+    if(Array.isArray(d.programme)) r.programme = d.programme; if(Array.isArray(d.conso)) r.conso = d.conso; r.ficheSource = d.ficheSource||""; }
+  return r;
+}
+async function saveReg(patch){
+  if(!needDb()) return false;
+  const next = mergeReg(Object.assign({}, S.reg, patch));
+  try { await S.db.doc("reglages/general").set(next); S.reg = next; return true; } catch(e){ toast(dbErr(e),4000); return false; }
+}
+
+/* =================== Init =================== */
+/* ---------- Base de données locale (enregistrée uniquement dans ce téléphone) ---------- */
+const LS_KEY = "gestionFerme.horsLigne.v1";
+// Données de départ : aucune (pour que le fichier de l'application ne contienne jamais vos chiffres)
+const INITIAL = null; // aucune donnée dans le fichier : vos données sont chargées depuis votre fichier de départ ou vos sauvegardes
+const clone = o => JSON.parse(JSON.stringify(o ?? null));
+let STORE;
+try { STORE = JSON.parse(localStorage.getItem(LS_KEY)); } catch(e) { STORE = null; }
+let STORE_OK = true;
+if(!STORE || typeof STORE !== "object"){ STORE = clone(INITIAL) || {}; STORE._meta = {cree: today(), derniereSauvegarde: null}; }
+STORE._meta = STORE._meta || {};
+function lsSave(){
+  try { localStorage.setItem(LS_KEY, JSON.stringify(STORE)); STORE_OK = true; return true; }
+  catch(e){ STORE_OK = false; setGlobalNote("⚠️ Ce navigateur refuse d'enregistrer les données (stockage plein ou bloqué). Faites une sauvegarde dans Réglages.","note err"); return false; }
+}
+const LISTEN = {};
+function fire(key){ (LISTEN[key]||[]).forEach(f => f()); }
+function changed(c, path){ fire("col:"+c); fire("doc:"+path); }
+const LDB = {
+  doc(path){ const [c, id] = path.split("/"); return {
+    onSnapshot(cb){ const f = () => { const d = (STORE[c]||{})[id]; cb({exists: !!d, data: () => clone(d||{}), metadata:{fromCache:false}}); };
+      (LISTEN["doc:"+path] = LISTEN["doc:"+path] || []).push(f); f(); },
+    async set(data){ (STORE[c] = STORE[c] || {})[id] = clone(data); lsSave(); changed(c, path); },
+    async update(data){ STORE[c] = STORE[c] || {}; STORE[c][id] = Object.assign({}, STORE[c][id] || {}, clone(data)); lsSave(); changed(c, path); },
+    async delete(){ if(STORE[c]) delete STORE[c][id]; lsSave(); changed(c, path); }
+  }; },
+  collection(c){ return {
+    onSnapshot(cb){ const f = () => cb({docs: Object.entries(STORE[c]||{}).map(([id, d]) => ({id, data: () => clone(d)})), metadata:{fromCache:false}});
+      (LISTEN["col:"+c] = LISTEN["col:"+c] || []).push(f); f(); },
+    async add(data){ const id = Date.now().toString(36) + Math.random().toString(36).slice(2,7); await LDB.doc(c+"/"+id).set(data); return {id}; }
+  }; }
+};
+// lancé après la lecture de tout le script (les constantes plus bas doivent exister)
+document.addEventListener("DOMContentLoaded", function init(){
+  ["pvDate","oeDate","dpDate"].forEach(id => $(id).value = today());
+  S.db = LDB;
+  LDB.doc("reglages/general").onSnapshot(s => { S.reg = mergeReg(s.exists ? s.data() : null); S.regLoaded = true; renderAll(); });
+  COLS.forEach(c => LDB.collection(c).onSnapshot(s => { S[c] = s.docs.map(d=>Object.assign({id:d.id}, d.data())); S.loaded[c] = true; renderAll(); }));
+  lsSave();
+  $("sync").textContent = "📱 Sur ce téléphone";
+  const vide = !["reglages","lots","portees","lapines","depenses"].some(c => STORE[c] && Object.keys(STORE[c]).length);
+  if(vide) setGlobalNote(`<b>Première utilisation</b> : chargez vos données avec le fichier <b>Gestion-Ferme-donnees-depart.json</b> (ou une sauvegarde).<div class="row" style="margin-top:8px"><span class="btn primary filebtn">📂 Choisir le fichier<input type="file" accept=".json,application/json" id="svIn0"></span></div>`);
+  if($("svIn0")) $("svIn0").addEventListener("change", e => { const f = e.target.files[0]; e.target.value = ""; if(f) restaurer(f).then(() => { if(Object.keys(STORE.reglages||{}).length) setGlobalNote(""); }); });
+  try { if(navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch(e){}
+  if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(()=>{});
+  renderSauvegarde();
+});
+
+/* ---------- Sauvegarde / restauration ---------- */
+function nomSauvegarde(){ return `gestion-ferme-sauvegarde-${today()}.json`; }
+function fichierSauvegarde(){ const data = clone(STORE); data._meta = Object.assign({}, data._meta, {exporte: new Date().toISOString(), app:"Gestion Ferme hors ligne"});
+  return new File([JSON.stringify(data, null, 1)], nomSauvegarde(), {type:"application/json"}); }
+function marquerSauvegarde(){ STORE._meta.derniereSauvegarde = today(); lsSave(); renderSauvegarde(); renderAll(); }
+async function partagerSauvegarde(){
+  const f = fichierSauvegarde();
+  try { if(navigator.canShare && navigator.canShare({files:[f]})){ await navigator.share({files:[f], title:"Sauvegarde Gestion Ferme"}); marquerSauvegarde(); toast("Sauvegarde envoyée."); return; } } catch(e){ if(e && e.name==="AbortError") return; }
+  telechargerSauvegarde();
+}
+function telechargerSauvegarde(){
+  const f = fichierSauvegarde(); const a = document.createElement("a"); a.href = URL.createObjectURL(f); a.download = f.name;
+  document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  marquerSauvegarde(); toast("Fichier de sauvegarde enregistré dans Téléchargements.");
+}
+async function restaurer(file){
+  let data; try { data = JSON.parse(await file.text()); } catch(e){ return toast("Ce fichier n'est pas une sauvegarde valide.", 4000); }
+  if(!data || typeof data !== "object" || !(data.reglages || data.lots || data.portees || data.lapines)) return toast("Ce fichier n'est pas une sauvegarde de Gestion Ferme.", 4000);
+  if(!(await confirmBox(`Remplacer toutes les données de ce téléphone par la sauvegarde du ${data._meta && data._meta.exporte ? frDateY(data._meta.exporte.slice(0,10)) : "fichier"} ?`, "Remplacer"))) return;
+  STORE = data; STORE._meta = Object.assign({}, data._meta, {restaure: today()});
+  lsSave(); Object.keys(LISTEN).forEach(fire); renderSauvegarde(); toast("Données restaurées.");
+}
+function joursDepuisSauvegarde(){ const d = STORE._meta && STORE._meta.derniereSauvegarde; return d ? diffDays(d, today()) : null; }
+function renderSauvegarde(){
+  const el = $("sauvegardeInfo"); if(!el) return; const j = joursDepuisSauvegarde();
+  el.innerHTML = j===null ? `<span class="neg">Aucune sauvegarde faite pour l'instant.</span>` : `Dernière sauvegarde : <b>${frDateY(STORE._meta.derniereSauvegarde)}</b> (${dans(-j)}).`;
+}
+function photoAvail(){ document.querySelectorAll(".photoOnly").forEach(el => el.classList.toggle("hidden", !S.imgMax)); }
+photoAvail();
+$("svShare").onclick = partagerSauvegarde;
+$("svDl").onclick = telechargerSauvegarde;
+$("svIn").addEventListener("change", e => { const f = e.target.files[0]; e.target.value = ""; if(f) restaurer(f); });
+
+$("nav").addEventListener("click", e => {
+  const b = e.target.closest("button[data-tab]"); if(!b) return;
+  S.tab = b.dataset.tab;
+  document.querySelectorAll("#nav button").forEach(x=>x.classList.toggle("on",x===b));
+  document.querySelectorAll("section.tab").forEach(s=>s.classList.toggle("on", s.id==="tab-"+S.tab));
+  window.scrollTo(0,0); renderAll();
+});
+function renderAll(){ renderAccueil(); renderLapins(); renderPondeuses(); renderDepenses(); renderReglages(); }
+
+/* =================== DÉPENSES =================== */
+function CATS(){ return {poules:"🐔 Poules", lapins:"🐇 Lapins", ferme:"🏠 Ferme"}; } // fonction : utilisable avant l'init
+function lundi(iso){ const d = new Date(iso+"T12:00:00"); return addDays(iso, -((d.getDay()+6)%7)); }
+function toutesDepenses(){
+  const a = S.depenses.map(x=>({id:x.id, date:x.date, cat:x.cat||"ferme", lib:x.libelle||"", mt:num(x.montant)}));
+  const b = S.provende.filter(x=>num(x.montant)>0).map(x=>({pv:x.id, date:x.date, cat:"poules", lib:`Provende ${fmtN(x.kg,1)} kg (onglet Poules)`, mt:num(x.montant)}));
+  return [...a, ...b].filter(x=>x.date).sort((x,y)=>y.date.localeCompare(x.date));
+}
+function renderDepenses(){
+  const all = toutesDepenses(); const lu = lundi(today());
+  const sem = all.filter(x=>lundi(x.date)===lu);
+  const tot = c => sem.filter(x=>!c||x.cat===c).reduce((s,x)=>s+x.mt,0);
+  $("dpSemaine").innerHTML = `<h3>📅 Cette semaine (du ${frDate(lu)} au ${frDate(addDays(lu,6))})</h3>
+    <div class="kpis" style="margin-top:0"><div class="kpi hero"><div class="l">Total</div><div class="v">${fmt(tot())}</div><div class="s">${sem.length} dépense(s)</div></div>
+      ${Object.keys(CATS()).map(c=>`<div class="kpi"><div class="l">${CATS()[c]}</div><div class="v">${fmt(tot(c))}</div></div>`).join("")}</div>
+    ${sem.length ? `<table>${sem.map(x=>`<tr><td class="small">${frDate(x.date)}</td><td class="small">${CATS()[x.cat]||""} · ${esc(x.lib)}</td><td class="n">${fmt(x.mt)}</td><td>${x.id?`<button class="link" data-dpdel="${x.id}">✕</button>`:""}</td></tr>`).join("")}</table>` : `<div class="empty">Aucune dépense notée cette semaine.</div>`}`;
+  // Historique par semaine (12 dernières semaines)
+  const weeks = []; for(let i=0;i<12;i++) weeks.push(addDays(lu, -7*i));
+  const rows = weeks.map(w => { const l = all.filter(x=>lundi(x.date)===w); const t = c => l.filter(x=>!c||x.cat===c).reduce((s,x)=>s+x.mt,0); return {w, n:l.length, t:t(), p:t("poules"), la:t("lapins"), f:t("ferme")}; }).filter((r,i)=>i===0||r.n);
+  const mois = all.filter(x=>x.date.slice(0,7)===today().slice(0,7)).reduce((s,x)=>s+x.mt,0);
+  const moy = rows.length ? rows.reduce((s,r)=>s+r.t,0)/rows.length : 0;
+  $("dpHist").innerHTML = `<h3>📊 Suivi par semaine</h3>
+    <div class="small" style="margin-bottom:8px">Ce mois-ci : <b>${fmt(mois)}</b> · moyenne : <b>${fmt(moy)}</b> par semaine</div>
+    <div class="tbl-wrap"><table><tr><th>Semaine du</th><th class="n">🐔</th><th class="n">🐇</th><th class="n">🏠</th><th class="n">Total</th></tr>
+    ${rows.map(r=>`<tr><td class="small">${frDate(r.w)}</td><td class="n small">${fmtN(r.p)}</td><td class="n small">${fmtN(r.la)}</td><td class="n small">${fmtN(r.f)}</td><td class="n"><b>${fmt(r.t)}</b></td></tr>`).join("")}</table></div>`;
+}
+$("dpAdd").onclick = async () => { if(!needDb()) return; const mt = num($("dpMt").value); if(!(mt>0)) return toast("Indiquez le montant.");
+  try{ await S.db.collection("depenses").add({date:$("dpDate").value||today(), cat:$("dpCat").value, libelle:$("dpLib").value.trim()||"Dépense", montant:mt, cree:Date.now()}); $("dpMt").value=""; $("dpLib").value=""; toast("Dépense notée."); }catch(err){ toast(dbErr(err)); } };
+document.addEventListener("click", async e => { const b = e.target.closest("[data-dpdel]"); if(!b) return;
+  if(await confirmBox("Supprimer cette dépense ?")) try{ await S.db.doc("depenses/"+b.dataset.dpdel).delete(); }catch(err){ toast(dbErr(err)); } });
+
+/* =================== Calculs LAPINS =================== */
+function partSalairesLapins(){ return 0; } // salaires comptés uniquement pour les pondeuses
+function salairesLapins(){ return num(R().ferme.salaires)*partSalairesLapins(); }
+function salairesVolaille(){ return num(R().ferme.salaires) - salairesLapins(); }
+function nbPortee(x){ return Math.max(0, num(x.nbNes)-num(x.nbMorts)); }
+function vieP(x){ const a = num(x.ageSortieJours)||num(R().lapin.ageSortieJours)||90; return [x.dateNaissance, addDays(x.dateNaissance, a)]; }
+function coutPorteeJours(p){
+  // Nourriture et entretien des jours d'élevage de la portée, partagés chaque jour entre les portées présentes (au prorata des lapins)
+  const cj = lapSemaine()/7; const [d0, d1] = vieP(p); const n = nbPortee(p); const t = today();
+  const autres = S.portees.filter(x=>x.id!==p.id && x.dateNaissance).map(x=>({v:vieP(x), n:nbPortee(x)}));
+  let tot = 0, auj = 0;
+  for(let d = d0; d < d1; d = addDays(d,1)){
+    let N = n; autres.forEach(o => { if(d >= o.v[0] && d < o.v[1]) N += o.n; });
+    const c = N ? cj*n/N : 0; tot += c; if(d <= t) auj += c;
+  }
+  return {tot, auj};
+}
+function porteeCalc(p){
+  const L = R().lapin;
+  const vivants = Math.max(0, num(p.nbNes) - num(p.nbMorts) - num(p.nbVendus));
+  const ageSortie = num(p.ageSortieJours) || num(L.ageSortieJours) || 90;
+  const ageJ = diffDays(p.dateNaissance, today());
+  const dateSortie = addDays(p.dateNaissance, ageSortie);
+  const restant = diffDays(today(), dateSortie);
+  const actives = S.portees.filter(x => !x.cloturee);
+  const totalViv = actives.reduce((s,x)=>s+Math.max(0,num(x.nbNes)-num(x.nbMorts)-num(x.nbVendus)),0);
+  const part = p.cloturee ? 1 : (totalViv ? vivants/totalViv : 1);
+  const ordre = [...S.portees].sort((a,b)=>(a.dateNaissance||"").localeCompare(b.dateNaissance||""));
+  const rang = ordre.findIndex(x=>x.id===p.id);
+  const nP = Math.max(1, num(L.parentsSurPortees)||1);
+  const partParents = rang>=0 && rang < nP ? num(L.coutParents)/nP : 0;
+  const mois = ageSortie/30.4;
+  const regime = L.methodeCout !== "portee";
+  const mensuelTot = lapMois() + salairesLapins();
+  const baseR = vivants || Math.max(0,num(p.nbNes)-num(p.nbMorts));
+  const cpj = regime ? null : coutPorteeJours(p);
+  const coutMensuel = regime ? coutLapinRegime()*baseR*(ageSortie/90) : cpj.tot;
+  const coutSalaires = salairesLapins()*mois*part;
+  const supp = (p.frais||[]).reduce((s,f)=>s+num(f.montant),0);
+  const total = partParents + coutMensuel + coutSalaires + supp;
+  const aCeJour = partParents + (regime ? coutMensuel*Math.max(0,Math.min(ageJ,ageSortie))/ageSortie : cpj.auj) + supp;
+  const base = Math.max(0,num(p.nbNes)-num(p.nbMorts)) || vivants;
+  const prixMin = base ? total/base : 0;
+  const prixConseille = roundUp(prixMin*(1+num(L.margePct)/100), num(L.arrondi));
+  const prixVise = num(L.prixVise);
+  const benefVise = prixVise ? prixVise*base - total : 0;
+  const prixIdeal = Math.max(prixVise||0, prixConseille);
+  const ventesL = p.ventes || (num(p.nbVendus) ? [{date:p.dateVente||"", nb:num(p.nbVendus), prix:num(p.recette)/num(p.nbVendus)}] : []);
+  const gainVentes = ventesL.reduce((s,v)=>s+num(v.nb)*(num(v.prix)-(num(v.coutUnit)||prixMin)),0);
+  return {regime, vivants, ageSortie, ageJ, dateSortie, restant, part, partParents, mois, coutMensuel, coutSalaires, supp, total, aCeJour, prixMin, prixConseille, prixVise, benefVise, prixIdeal, ventesL, gainVentes, base, totalViv};
+}
+
+/* =================== Calculs PONDEUSES =================== */
+function lotAchetes(l){ return (l.achats||[]).reduce((s,a)=>s+num(a.nombre),0); }
+// oiseaux présents dans le lot (poules + coqs pas encore vendus)
+function lotHens(l){ return Math.max(0, lotAchetes(l) - num(l.morts) - num(l.nbReformees) - num(l.coqsVendus)); }
+function coqsConnus(l){ return l.nbCoqs!==null && l.nbCoqs!==undefined && l.nbCoqs!==""; }
+function lotCoqs(l){ const v = lotHens(l); if(coqsConnus(l)) return Math.min(v, Math.max(0, num(l.nbCoqs)-num(l.coqsVendus))); return num(l.coqsVendus)>0 ? 0 : Math.round(v/2); }
+function lotPoules(l){ return Math.max(0, lotHens(l) - lotCoqs(l)); }
+function lotDates(l){
+  const V = R().volaille; const a0 = num(l.ageAchatSem)*7; const at = j => addDays(l.dateAchat, j - a0);
+  const ponteJ = num(V.ponteDebutSem)*7, coqsJ = num(V.venteCoqsSem)*7, reformeJ = num(V.ageReformeSem)*7;
+  return {a0, at, ponteJ, coqsJ, reformeJ, datePonte:at(ponteJ), dateCoqs:at(coqsJ), dateReforme:at(reformeJ), datePondoirs:at(ponteJ-14)};
+}
+function lotAchat(l){ return (l.achats||[]).reduce((s,a)=>s+num(a.nombre)*num(a.prixUnitaire),0); }
+function lotAgeJ(l, d=today()){ return num(l.ageAchatSem)*7 + diffDays(l.dateAchat, d); }
+function activeLots(){ return S.lots.filter(l => !l.cloture); }
+function totalHens(){ return activeLots().reduce((s,l)=>s+lotHens(l),0); }
+function consoFor(ageSem){
+  const t = (R().conso||[]).find(c => ageSem >= num(c.deSem) && ageSem <= num(c.aSem||999));
+  return t ? num(t.gJour) : num(R().volaille.consoGJour);
+}
+function prixKg(){
+  const p = [...S.provende].filter(x=>num(x.kg)>0 && num(x.montant)>0).sort((a,b)=>(b.date||"").localeCompare(a.date||""))[0];
+  return p ? num(p.montant)/num(p.kg) : num(R().volaille.prixKg);
+}
+function lotCalc(l){
+  const V = R().volaille; const D = lotDates(l);
+  const N = lotHens(l), poules = lotPoules(l), coqs = lotCoqs(l);
+  const achat = lotAchat(l);
+  const ageJ = lotAgeJ(l);
+  const ageSem = Math.floor(ageJ/7);
+  const conso = consoFor(ageSem);
+  const pk = prixKg();
+  const tot = totalHens();
+  const feedDay = N*conso/1000*pk;
+  const fixeDay = (num(V.fraisMensuels)+salairesVolaille())/30.4*(tot? N/tot : 1);
+  // Croissance : de l'arrivée au début de la ponte (coqs nourris jusqu'à leur vente)
+  const debutPonteJ = Math.max(D.ponteJ, D.a0);
+  let croissance = 0;
+  for(let a = D.a0; a < debutPonteJ; a++){ const n = poules + (a < D.coqsJ ? coqs : 0); croissance += n*consoFor(Math.floor(a/7))/1000*pk + fixeDay; }
+  const cycle = Math.max(1, D.reformeJ - debutPonteJ); // jours de ponte
+  const consoPonte = consoFor(Math.floor(debutPonteJ/7)+8);
+  const feedPonte = poules*consoPonte/1000*pk;
+  const soinsTotal = N*num(V.soinsParPoule);
+  const recCoqs = num(l.recetteCoqs) + coqs*num(V.prixCoq);
+  const amortDay = Math.max(0, achat + croissance + soinsTotal - recCoqs - poules*num(V.valeurReforme))/cycle;
+  const coutDay = feedPonte+fixeDay+amortDay;
+  const oeufsDay = poules*num(V.tauxPonte)/100;
+  const prixMin = oeufsDay ? coutDay/oeufsDay : 0;
+  const prixConseille = Math.ceil(prixMin*(1+num(V.margePct)/100)/10)*10;
+  const P = num(V.prixOeufPratique) || prixConseille;
+  const coutCycle = achat + croissance + soinsTotal + (feedPonte+fixeDay)*cycle;
+  const recetteOeufs = oeufsDay*cycle*P;
+  const reformeMin = poules ? Math.max(0,(coutCycle - recCoqs - recetteOeufs)/poules) : 0;
+  const benefCycle = recetteOeufs + recCoqs + poules*num(V.valeurReforme) - coutCycle;
+  return {N, poules, coqs, achat, ageJ, ageSem, cycle, dateReforme:D.dateReforme, datePonte:D.datePonte, dateCoqs:D.dateCoqs, conso, consoPonte, pk, feedDay, feedPonte, fixeDay, croissance, soinsTotal, recCoqs, amortDay, coutDay, oeufsDay, prixMin, prixConseille, P, coutCycle, recetteOeufs, reformeMin, benefCycle,
+    enPonte: ageJ >= D.ponteJ, restantReforme: diffDays(today(), D.dateReforme), restantPonte: diffDays(today(), D.datePonte), restantCoqs: diffDays(today(), D.dateCoqs)};
+}
+function lotEtapes(l){
+  const c = lotCalc(l); const D = lotDates(l); const V = R().volaille; const ev = [];
+  if(!coqsConnus(l)) ev.push({date:D.at(56), ic:"👀", t:"Reconnaître les coqs", d:"vers 8 semaines : crête et barbillons plus grands et plus rouges, pattes plus grosses. Notez le nombre de coqs (bouton « Coqs »)."});
+  if(c.coqs>0) ev.push({date:c.dateCoqs, ic:"🐓", t:"Vendre les coqs", d:`${c.coqs} coq(s)${coqsConnus(l)?"":" (estimation)"}${num(V.prixCoq)?` · prix estimé ${fmt(V.prixCoq)}`:""} · gardez 1 coq pour 8 à 10 poules seulement si vous voulez des œufs fécondés`});
+  ev.push({date:addDays(c.datePonte,-28), ic:"🌾", t:"Passer à l'aliment ponte", d:"provende ponte, ou ajoutez des coquilles broyées / du calcaire à la ration"});
+  ev.push({date:D.datePondoirs, ic:"🪺", t:"Installer les pondoirs", d:"1 pondoir pour 4 à 5 poules, dans un coin sombre, avec de la paille"});
+  ev.push({date:c.datePonte, ic:"🥚", t:"Début de ponte prévu", d:`${c.poules} poule(s) · notez les œufs ramassés chaque jour`});
+  return ev.filter(e => e.date >= l.dateAchat).sort((a,b)=>a.date.localeCompare(b.date));
+}
+function provendeEtat(){
+  const lots = activeLots(); const hens = totalHens();
+  const besoinJourKg = lots.reduce((s,l)=>s+lotHens(l)*consoFor(Math.floor(lotAgeJ(l)/7))/1000,0);
+  const hist = [...S.provende].sort((a,b)=>(a.date||"").localeCompare(b.date||""));
+  const last = hist[hist.length-1];
+  let stock = null;
+  if(hist.length){
+    // stock estimé = achats − consommation depuis le premier achat
+    const first = hist[0].date; const jours = Math.max(0, diffDays(first, today()));
+    const achete = hist.reduce((s,x)=>s+num(x.kg),0);
+    stock = Math.max(0, achete - besoinJourKg*jours);
+  }
+  const prochain = last ? addDays(last.date, 7) : today();
+  const joursStock = stock!==null && besoinJourKg ? Math.floor(stock/besoinJourKg) : null;
+  const semaineKg = besoinJourKg*7;
+  return {hens, besoinJourKg, semaineKg, last, stock, joursStock, prochain, enJours: diffDays(today(), prochain), coutSemaine: semaineKg*prixKg()};
+}
+const JOURS = ["dim","lun","mar","mer","jeu","ven","sam"];
+const JOURS_L = ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
+function joursTxt(arr){ return (arr||[]).map(j=>JOURS[j]).join(" "); }
+function parseJours(s){ const out=[]; String(s||"").toLowerCase().split(/[\s,;\/]+/).forEach(w=>{ const i = w ? JOURS.findIndex(j=>w.startsWith(j)) : -1; if(i>=0 && !out.includes(i)) out.push(i); }); return out.sort(); }
+function occurrences(l, horizon=30){
+  const out = []; const a0 = num(l.ageAchatSem)*7; const V = R().volaille; const fin = num(V.ageReformeSem)*7; const t = today();
+  const dateAge = a => addDays(l.dateAchat, a - a0);
+  const push = (id, it, age, date, extra) => out.push(Object.assign({id, lot:l, item:it, age, date, fait:S.soins.find(s=>s.id===id)}, extra||{}));
+  (R().programme||[]).forEach(it => {
+    const jours = Array.isArray(it.jours) ? it.jours : [];
+    if(jours.length){ // soin à jours fixes de la semaine (ex. tous les lundis)
+      const finAge = Math.min(fin, num(it.ageFinJours)||fin);
+      let d = dateAge(Math.max(a0, num(it.ageJours))); const from = addDays(t,-7); if(d < from) d = from;
+      const lim = addDays(t, horizon), dFin = dateAge(finAge);
+      for(; d <= lim && d <= dFin; d = addDays(d,1)){
+        if(!jours.includes(new Date(d+"T12:00:00").getDay())) continue;
+        push(`${l.id}_${it.id}_${d}`, it, a0 + diffDays(l.dateAchat, d), d, {hebdo:true});
+      }
+      return;
+    }
+    const ai = num(it.ageJours); const rep = num(it.repeterJours); const dur = Math.max(1, num(it.dureeJours)||1);
+    for(let a=ai, k=0; a<=fin && k<200; a+= (rep>0?rep:1e9), k++){
+      for(let j=0; j<dur; j++){ const aj = a+j; if(aj < a0) continue;
+        const it2 = dur>1 ? Object.assign({}, it, {mode:`jour ${j+1} sur ${dur}${it.mode?" · "+it.mode:""}`}) : it;
+        push(`${l.id}_${it.id}_${aj}`, it2, aj, dateAge(aj)); }
+      const nv = num(V.vitApresVaccin);
+      if(it.type==="vaccin" && nv>0 && a >= a0) for(let j=1; j<=nv; j++)
+        push(`${l.id}_${it.id}_${a}_vit${j>1?j:""}`, {id:it.id+"_vit", type:"vitamine", produit:`Vitamines après le vaccin ${it.produit||""}`.trim(), mode:`jour ${j} sur ${nv}${R().volaille.doseVitamines?" · "+R().volaille.doseVitamines:""}`}, a+j, dateAge(a+j));
+      if(!(rep>0)) break;
+    }
+  });
+  return out.sort((x,y)=>x.date.localeCompare(y.date));
+}
+
+/* =================== ACCUEIL =================== */
+function renderAccueil(){
+  const t = today(); const items = [];
+  // Provende
+  const pe = provendeEtat();
+  if(pe.hens>0){
+    const urgent = pe.enJours<=0 || (pe.joursStock!==null && pe.joursStock<=2);
+    if(pe.enJours<=1 || urgent) items.push({ic:"🌾", ord:pe.enJours, cls:pe.enJours<0?"bad":"warn",
+      t:`Acheter la provende ${pe.last?dans(pe.enJours):"(aucun achat noté)"}`,
+      d:`Besoin pour 7 jours : <b>${fmtN(pe.semaineKg,1)} kg</b> (${fmtN(pe.semaineKg/50,1)} sac(s) de 50 kg)${prixKg()?` · environ ${fmt(pe.coutSemaine)}`:""}${pe.joursStock!==null?` · stock estimé : ${fmtN(pe.stock,1)} kg (${pe.joursStock} jour(s))`:""}`});
+  }
+  // Soins
+  activeLots().forEach(l => occurrences(l).forEach(o => {
+    if(o.fait) return; const d = diffDays(t, o.date);
+    if(o.hebdo ? (d < -1 || d > 1) : d > 3) return;
+    items.push({ic:o.item.type==="vaccin"?"💉":"💊", ord:d, cls:d<0?"bad":"warn", soin:o.id,
+      t:`${typeLabel(o.item.type)} : ${esc(o.item.produit||"")} — ${esc(l.nom)}`, d:`${d<0?`<span class="neg">En retard (${frDate(o.date)})</span>`:`Prévu ${dans(d)} (${frDate(o.date)})`} · poulets de ${ageTxt(o.age)}${o.item.mode?` · ${esc(o.item.mode)}`:""}`});
+  }));
+  // Étapes Kombo (coqs, aliment ponte, pondoirs, ponte)
+  activeLots().forEach(l => lotEtapes(l).forEach(e => { const d = diffDays(t, e.date);
+    if(d <= 7 && d >= -3) items.push({ic:e.ic, ord:d, cls:d<0?"bad":"warn", t:`${e.t} — ${esc(l.nom)}`, d:`${d<0?`<span class="neg">${dans(d)}</span>`:dans(d)} (${frDate(e.date)}) · ${e.d}`}); }));
+  // Lapins
+  S.portees.filter(p=>!p.cloturee).forEach(p => { const c = porteeCalc(p);
+    if(c.restant <= 7) items.push({ic:"🐇", ord:c.restant, cls:c.restant<0?"bad":"good", t:`Sortir la portée « ${esc(p.nom)} » ${dans(c.restant)}`,
+      d:`${c.vivants} lapin(s) · prix minimum <b>${fmt(c.prixMin)}</b>${c.prixVise?` · prix visé <b>${fmt(c.prixVise)}</b>`:` · prix conseillé <b>${fmt(c.prixConseille)}</b>`} par lapin`}); });
+  // Reproduction (sevrage en groupe, saillies en contrôlé)
+  S.lapines.forEach(f => lapineEtat(f).forEach(ev => { const dd = diffDays(t, ev.date);
+    if(dd <= 3 && dd >= -10) items.push({ic:ev.ic, ord:dd, cls:dd<0?"bad":"warn", t:`${ev.t} — ${esc(f.nom)}`, d:dd<0?`<span class="neg">en retard (${frDate(ev.date)})</span>`:`${dans(dd)} (${frDate(ev.date)})`}); }));
+  // Réforme
+  activeLots().forEach(l => { const c = lotCalc(l); if(c.restantReforme <= 14) items.push({ic:"🐔", ord:c.restantReforme, cls:"warn", t:`Réforme du lot « ${esc(l.nom)} » ${dans(c.restantReforme)}`, d:`${c.poules} poule(s) · vendre au minimum <b>${fmt(c.reformeMin)}</b> par poule`}); });
+  // Sauvegarde hebdomadaire (version hors ligne)
+  if(typeof joursDepuisSauvegarde === "function"){ const js = joursDepuisSauvegarde();
+    if(js===null || js>=7) items.push({ic:"💾", ord:-100, cls:"warn", t:"Sauvegarder vos données", d:`${js===null?"Aucune sauvegarde faite.":`Dernière sauvegarde ${dans(-js)}.`} Réglages → « Sauvegarder et envoyer » (Drive, e-mail ou WhatsApp à vous-même).`}); }
+  items.sort((a,b)=>a.ord-b.ord);
+  $("todo").innerHTML = items.length ? items.map(i=>`<div class="todo"><span class="ic">${i.ic}</span><div class="grow"><div class="t">${i.t}</div><div class="d">${i.d}</div></div>${i.soin?`<button class="btn sm" data-soin="${i.soin}">Fait</button>`:""}</div>`).join("")
+    : `<div class="empty">Rien d'urgent pour les 3 prochains jours 👍</div>`;
+
+  // Résumé lapins
+  const act = S.portees.filter(p=>!p.cloturee);
+  if(!act.length) $("homeLapins").innerHTML = `<div class="empty">Aucune portée. <button class="link" data-goto="lapins">Ajouter votre portée</button></div>`;
+  else { const cs = act.map(p=>({p,c:porteeCalc(p)})).sort((a,b)=>a.c.restant-b.c.restant);
+    const nb = cs.reduce((s,x)=>s+x.c.vivants,0); const n = cs[0];
+    $("homeLapins").innerHTML = `<div class="kpis" style="margin:0"><div class="kpi"><div class="l">Lapins en élevage</div><div class="v">${nb}</div><div class="s">${act.length} portée(s)</div></div>
+      <div class="kpi"><div class="l">Prochaine sortie</div><div class="v">${frDate(n.c.dateSortie)}</div><div class="s">« ${esc(n.p.nom)} » ${dans(n.c.restant)}</div></div>
+      <div class="kpi hero"><div class="l">Prix minimum / lapin</div><div class="v">${fmt(n.c.prixMin)}</div><div class="s">${n.c.prixVise?`prix visé : ${fmt(n.c.prixVise)}`:`conseillé : ${fmt(n.c.prixConseille)}`}</div></div></div>`; }
+
+  // Résumé pondeuses
+  const lots = activeLots();
+  if(!lots.length) $("homePondeuses").innerHTML = `<div class="empty">Pas encore de poulets : les rappels de provende et de soins démarreront quand vous créerez votre premier lot. <button class="link" data-goto="pondeuses">Créer un lot</button></div>`;
+  else { const hens = totalHens(); const cs = lots.map(lotCalc);
+    const oeufs = cs.reduce((s,c)=>s+c.oeufsDay,0); const cout = cs.reduce((s,c)=>s+c.coutDay,0);
+    const pmin = oeufs ? cout/oeufs : 0; const V = R().volaille; const pc = Math.ceil(pmin*(1+num(V.margePct)/100)/10)*10;
+    const nx = cs.filter(c=>!c.enPonte).sort((a,b)=>a.restantPonte-b.restantPonte)[0];
+    const pl = cs.reduce((s,c)=>s+c.poules,0), cq = cs.reduce((s,c)=>s+c.coqs,0);
+    $("homePondeuses").innerHTML = `${!prixKg()?`<div class="note">Renseignez un achat de provende (ou son prix au kg dans Réglages) pour calculer les coûts et le prix de l'œuf.</div>`:""}
+      <div class="kpis" style="margin:0"><div class="kpi"><div class="l">Poulets Kombo</div><div class="v">${hens}</div><div class="s">≈ ${pl} poule(s) + ${cq} coq(s)</div></div>
+      ${nx ? `<div class="kpi hero"><div class="l">🥚 Début de ponte prévu</div><div class="v">${frDateY(nx.datePonte)}</div><div class="s">${dans(nx.restantPonte)} · poulets de ${ageTxt(nx.ageJ)}</div></div>`
+           : `<div class="kpi hero"><div class="l">Prix minimum / œuf</div><div class="v">${fmt(pmin)}</div><div class="s">conseillé : ${fmt(pc)} · plateau ${fmt(pc*num(V.oeufsPlateau||30))}</div></div>`}
+      <div class="kpi"><div class="l">Provende</div><div class="v">${fmtN(provendeEtat().semaineKg,1)} kg</div><div class="s">par semaine · ${fmtN(provendeEtat().besoinJourKg*1000/3)} g par repas (3 repas)</div></div></div>`; }
+}
+document.addEventListener("click", async e => {
+  const g = e.target.closest("[data-goto]"); if(g){ document.querySelector(`#nav [data-tab="${g.dataset.goto}"]`).click(); return; }
+  const s = e.target.closest("[data-soin]"); if(s){ soinFait(s.dataset.soin); }
+});
+function typeLabel(t){ return ({vaccin:"Vaccin", vitamine:"Vitamines", deparasitage:"Déparasitage", anticoccidien:"Anticoccidien"})[t] || "Soin"; }
+function soinFait(id){
+  openModal(`<h3>Soin effectué</h3><div class="grid2"><label class="fld">Date<input type="date" id="sfDate" value="${today()}"></label><label class="fld">Coût (Ar) — facultatif<input type="number" inputmode="decimal" id="sfCout"></label></div>
+  <div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" id="sfN">Annuler</button><button class="btn" id="sfSkip">Ignorer ce soin</button><button class="btn primary" id="sfY">Marquer fait</button></div>`);
+  $("sfN").onclick = closeModal;
+  const save = async (ignore) => { if(!needDb()) return; try{ await S.db.doc("soins/"+id).set({date:$("sfDate").value||today(), cout:num($("sfCout").value), ignore:!!ignore}); closeModal(); toast(ignore?"Soin ignoré.":"Soin noté."); }catch(err){ toast(dbErr(err),4000);} };
+  $("sfY").onclick = () => save(false); $("sfSkip").onclick = () => save(true);
+}
+
+/* =================== REPRODUCTION (lapines) =================== */
+function lapMois(){ const L = R().lapin; return num(L.coutJour)*num(L.joursSemaine)*30.4/7; }
+function lapSemaine(){ const L = R().lapin; return num(L.coutJour)*num(L.joursSemaine); }
+function delaiSaillie(){ const L = R().lapin; return L.rythme==="extensif" ? num(L.sevrageJours)||35 : 11; }
+function lapineEtat(f){
+  // renvoie les prochaines échéances d'une lapine
+  const t = today(); const ev = [];
+  if(R().lapin.modeRepro !== "controle"){
+    if(f.dateMiseBas && !f.sevrageFait){ const sev = addDays(f.dateMiseBas, num(R().lapin.sevrageJours)||35); if(sev >= addDays(t,-7)) ev.push({k:"sev", date:sev, t:"Sevrage : séparer les lapereaux de la mère", ic:"🍼"}); }
+    return ev;
+  }
+  if(f.etat==="saillie" && f.dateSaillie){
+    const s = f.dateSaillie;
+    ev.push({k:"palp", date:addDays(s,PALPATION), t:"Palpation (vérifier si elle est pleine)", ic:"✋"});
+    ev.push({k:"nid", date:addDays(s,NID), t:"Mettre la boîte à nid", ic:"🪺"});
+    ev.push({k:"mb", date:addDays(s,GESTATION), t:"Mise bas prévue", ic:"🐣"});
+  }
+  if(f.dateMiseBas){
+    const mb = f.dateMiseBas;
+    const sev = addDays(mb, num(R().lapin.sevrageJours)||35);
+    if(sev >= addDays(t,-3) && !f.sevrageFait) ev.push({k:"sev", date:sev, t:"Sevrage des lapereaux", ic:"🍼"});
+    if(f.etat!=="saillie") ev.push({k:"sail", date:addDays(mb, delaiSaillie()), t:"Présenter au mâle (saillie)", ic:"❤️"});
+  }
+  if(f.etat==="vide" && !f.dateMiseBas) ev.push({k:"sail", date:f.dateRetour||t, t:"Présenter au mâle (saillie)", ic:"❤️"});
+  if(f.etat==="vide" && f.dateMiseBas && f.dateRetour) { const i = ev.findIndex(e=>e.k==="sail"); if(i>=0) ev[i].date = f.dateRetour; }
+  return ev.sort((a,b)=>a.date.localeCompare(b.date));
+}
+function etatLabel(f){
+  if(f.etat==="saillie") return `<span class="badge warn">saillie le ${frDate(f.dateSaillie)}</span>`;
+  if(f.etat==="allaitante") return `<span class="badge good">allaite (mise bas ${frDate(f.dateMiseBas)})</span>`;
+  return `<span class="badge">vide</span>`;
+}
+function lapinPlan(){
+  const L = R().lapin; const nbF = S.lapines.length || num(L.femelles);
+  const an = lapSemaine()*52;
+  const parAn = nbF*num(L.vendusParFemelleAn);
+  const coutLapin = parAn ? (an + num(L.coutParents))/parAn : 0;
+  const coutLapinCroisiere = parAn ? an/parAn : 0;
+  // premières sorties des nouvelles portées
+  const sorties = S.lapines.map(f => { if(f.etat==="saillie" && f.dateSaillie) return addDays(f.dateSaillie, GESTATION + (num(L.ageSortieJours)||90)); return null; }).filter(Boolean).sort();
+  return {nbF, an, parAn, coutLapin, coutLapinCroisiere, sorties};
+}
+function coutLapinRegime(){ const p = lapinPlan(); return p.parAn ? lapSemaine()*52/p.parAn : 0; }
+function simulation(){
+  // Trésorerie prévue : dépenses quotidiennes + achat des reproducteurs, ventes à 26 000 Ar à chaque sortie
+  const L = R().lapin; const pv = num(L.prixVise); const t = today();
+  const debut = L.debutElevage || t; const sortie = num(L.ageSortieJours)||90;
+  const nbF = S.lapines.length || num(L.femelles);
+  const parPortee = 6; const portAn = num(L.vendusParFemelleAn)/parPortee; const interv = portAn ? Math.round(365/portAn) : 88;
+  const ventes = []; // {date, nb}
+  S.portees.filter(x=>!x.cloturee).forEach(x => ventes.push({date:addDays(x.dateNaissance, num(x.ageSortieJours)||sortie), nb:Math.max(0,num(x.nbNes)-num(x.nbMorts)-num(x.nbVendus))}));
+  const fin = addDays(t, 730);
+  const fem = S.lapines.length ? S.lapines : Array.from({length:nbF}, ()=>({etat:"vide"}));
+  fem.forEach(f => {
+    let mb;
+    if(f.etat==="saillie" && f.dateSaillie) mb = addDays(f.dateSaillie, GESTATION);
+    else if(f.dateMiseBas) mb = addDays(f.dateMiseBas, interv); else mb = addDays(t, 1+GESTATION);
+    if(mb < addDays(t, GESTATION)) mb = addDays(t, 1+GESTATION);
+    for(; mb < fin; mb = addDays(mb, interv)) ventes.push({date:addDays(mb, sortie), nb:parPortee, prev:true});
+  });
+  ventes.sort((a,b)=>a.date.localeCompare(b.date));
+  const vendus = S.portees.reduce((s,x)=>s+num(x.recette),0);
+  let cum = -num(L.coutParents) + vendus; let jour = debut; let payback = null; const parJour = lapSemaine()/7;
+  const pts = {}; let vi = 0;
+  for(let d = 0; d <= diffDays(debut, fin); d++){
+    const dt = addDays(debut, d); cum -= parJour;
+    while(vi < ventes.length && ventes[vi].date <= dt){ if(ventes[vi].date >= t) cum += ventes[vi].nb*pv; vi++; }
+    if(payback===null && cum >= 0 && dt >= t) payback = dt;
+    if(dt===addDays(t,182)) pts.m6 = cum; if(dt===addDays(t,365)) pts.m12 = cum;
+  }
+  return {payback, pts, ventes:ventes.filter(v=>v.date>=t).slice(0,5), interv};
+}
+function renderLapines(){
+  const L = R().lapin; const p = lapinPlan();
+  const actViv = S.portees.filter(x=>!x.cloturee).reduce((s,x)=>s+Math.max(0,num(x.nbNes)-num(x.nbMorts)-num(x.nbVendus)),0);
+  const conseille = roundUp(p.coutLapinCroisiere*(1+num(L.margePct)/100), num(L.arrondi));
+  const pv = num(L.prixVise); const seuilMois = pv ? lapMois()/pv : 0;
+  const benefAn1 = pv ? p.parAn*pv - p.an - num(L.coutParents) : 0; const benefAn = pv ? p.parAn*pv - p.an : 0;
+  $("lapinPlan").innerHTML = `<h3>📈 Plan de rentabilité</h3>
+    <div class="kpis" style="margin-top:0">
+      <div class="kpi"><div class="l">Coût de l'élevage</div><div class="v">${fmt(lapSemaine())}</div><div class="s">par semaine (${fmt(L.coutJour)} × ${num(L.joursSemaine)} jours) · ≈ ${fmt(lapMois())} / mois</div></div>
+      <div class="kpi"><div class="l">Reproducteurs</div><div class="v">${p.nbF} ♀ + ${num(L.males)} ♂</div><div class="s">${actViv} lapereau(x) en élevage</div></div>
+      <div class="kpi"><div class="l">Objectif de production</div><div class="v">${fmtN(p.parAn)} lapins / an</div><div class="s">${num(L.vendusParFemelleAn)} par femelle · ≈ ${fmtN(p.parAn/12,1)} par mois</div></div>
+      <div class="kpi"><div class="l">Prix minimum quand l'élevage tourne</div><div class="v">${fmt(p.coutLapinCroisiere)}</div><div class="s">par lapin · 1re année avec achat des reproducteurs : ${fmt(p.coutLapin)}</div></div>
+      ${pv ? `<div class="kpi hero"><div class="l">Prix de vente visé</div><div class="v">${fmt(pv)}</div><div class="s">bénéfice ≈ ${fmt(pv - p.coutLapin)} par lapin la 1re année, ${fmt(pv - p.coutLapinCroisiere)} ensuite</div></div>
+      <div class="kpi"><div class="l">Bénéfice prévu par an</div><div class="v ${benefAn1<0?"neg":"pos"}">${fmt(benefAn1)}</div><div class="s">1re année (reproducteurs payés) · ensuite ${fmt(benefAn)} / an</div></div>` : ""}
+    </div>
+    ${pv ? (()=>{ const sim = simulation(); return `<div class="note info" style="margin:6px 0 10px"><b>💰 Remboursement de l'élevage</b><br>
+      Avec les ${fmt(L.coutParents)} des reproducteurs, ${fmt(lapSemaine())} par semaine de repas et d'entretien, et des ventes à ${fmt(pv)} :<br>
+      ${sim.payback ? `tout l'argent dépensé est récupéré <b>vers le ${frDateY(sim.payback)}</b>.` : `l'élevage n'est pas remboursé dans les 2 ans : il faut plus de lapins vendus par femelle.`}
+      ${sim.pts.m6!==undefined?`<br>Dans 6 mois : <b class="${sim.pts.m6<0?"neg":"pos"}">${fmt(sim.pts.m6)}</b> · dans 12 mois : <b class="${sim.pts.m12<0?"neg":"pos"}">${fmt(sim.pts.m12)}</b> (argent gagné moins tout ce qui a été dépensé depuis le ${frDate(L.debutElevage||today())}).`:""}
+      <br><span class="small">Prochaines sorties prévues : ${sim.ventes.map(v=>`${frDate(v.date)} (${v.nb}${v.prev?" prévus":""})`).join(" · ")}</span></div>`; })() : ""}
+    ${pv ? `<div class="small" style="margin-bottom:6px">🎯 À ${fmt(pv)} le lapin, il suffit d'en vendre <b>${fmtN(Math.ceil(seuilMois*10)/10,1)} par mois</b> (≈ ${Math.ceil(seuilMois*12)} par an) pour payer le repas et l'entretien. Tout le reste est du bénéfice.</div>` : ""}
+    <div class="small" style="line-height:1.55">
+      ${L.modeRepro!=="controle" ? `🗓️ <b>En élevage en groupe</b> : mettez une boîte à nid (ou un coin calme avec de la paille) par femelle, et passez voir les nids chaque jour. Dès qu'une femelle a mis bas, notez-le ici. Séparez les lapereaux au sevrage pour qu'ils grandissent jusqu'à la sortie, et gardez le mâle avec les femelles pour qu'elles soient vite de nouveau pleines.` : p.sorties.length ? `🗓️ Premières ventes des nouvelles portées : <b>vers le ${frDateY(p.sorties[0])}</b> (saillie + 31 jours de gestation + ${num(L.ageSortieJours)||90} jours d'élevage).` : `🗓️ <b>Pour être rentable le plus vite possible : faites saillir les ${p.nbF} femelles dès maintenant</b> (si elles ont au moins 4 mois et demi). Les premières ventes arriveront environ 121 jours après (31 jours de gestation + 90 jours d'élevage).`}<br>
+      💡 Les ${fmt(lapSemaine())} par semaine se paient avec ou sans lapereaux : plus il y a de lapins en même temps, plus le coût par lapin baisse. ${L.methodeCout==="portee" ? `Chaque portée paie la nourriture et l'entretien des jours où elle est en élevage, partagés avec les autres portées présentes en même temps. Tant qu'une portée est seule, elle coûte cher ; dès que plusieurs portées grandissent ensemble, le coût de chacune baisse vers environ ${fmt(p.coutLapinCroisiere)} par lapin.` : `L'application répartit donc ces frais sur tous les lapins que l'élevage produira dans l'année : environ ${fmt(p.coutLapinCroisiere)} par lapin.`}<br>
+      🔧 <b>Ce que vous pouvez régler pour gagner plus</b> (Réglages) : ${L.modeRepro!=="controle"?"des femelles toujours avec le mâle et bien nourries ;":"faire saillir les femelles sans attendre (rythme semi-intensif) ;"} viser plus de lapins par femelle et par an ; rembourser les reproducteurs sur plus de portées (actuellement ${num(L.parentsSurPortees)} portées, soit ${fmt(num(L.coutParents)/Math.max(1,num(L.parentsSurPortees)))} par portée). Garder la sortie à 90 jours : chaque semaine d'élevage en plus coûte environ ${fmt(coutLapinRegime()*7/90)} par lapin sans augmenter le prix de vente.<br>
+      ⚠️ Vérifiez que ${fmt(L.coutJour)} par jour suffit pour nourrir aussi tous les lapereaux quand les ${p.nbF} femelles produiront ; sinon augmentez-le dans les Réglages.
+    </div>`;
+  const list = [...S.lapines].sort((a,b)=>(a.nom||"").localeCompare(b.nom||"","fr"));
+  $("lapines").innerHTML = `<div class="row" style="margin-bottom:8px"><h3 class="grow" style="margin:0">❤️ Reproduction (${list.length} femelle${list.length>1?"s":""})</h3><button class="btn sm" id="lapineAdd">➕ Femelle</button></div>
+    ${L.modeRepro!=="controle" ? `<p class="small muted" style="margin:0 0 8px">Élevage en groupe : les lapins vivent ensemble, les accouplements ne sont pas suivis. Notez seulement chaque <b>mise bas observée</b> (nid fait de poils, lapereaux) : l'application crée la portée, rappelle le sevrage à ${num(L.sevrageJours)||35} jours et la sortie à ${num(L.ageSortieJours)||90} jours.</p>` : `<p class="small muted" style="margin:0 0 8px">Rythme ${L.rythme==="extensif"?"extensif : nouvelle saillie après le sevrage":"semi-intensif : nouvelle saillie 11 jours après la mise bas"} · gestation 31 jours · sevrage à ${num(L.sevrageJours)||35} jours.</p>`}` +
+    (list.length ? list.map(f => { const ev = lapineEtat(f); const nx = ev[0];
+      if(L.modeRepro!=="controle") return `<div class="todo"><span class="ic">🐰</span><div class="grow"><div class="t">${esc(f.nom)}</div>
+        <div class="d">${f.dateMiseBas?`Dernière mise bas : ${frDate(f.dateMiseBas)} (${num(f.nbPortees)} portée(s))${nx?` · <b>${nx.t}</b> ${dans(diffDays(today(),nx.date))}`:""}`:"Pas encore de mise bas notée"}</div>
+        <div class="row" style="margin-top:6px"><button class="btn sm primary" data-lmb="${f.id}">🐣 Mise bas observée</button>${nx&&nx.k==="sev"?`<button class="btn sm" data-lsev="${f.id}">🍼 Sevrage fait</button>`:""}<button class="link small" data-ledit2="${f.id}">modifier</button></div></div></div>`;
+      return `<div class="todo"><span class="ic">🐰</span><div class="grow"><div class="t">${esc(f.nom)} ${etatLabel(f)}</div>
+        <div class="d">${nx ? `Prochaine étape : <b>${nx.t}</b> — ${frDate(nx.date)} (${dans(diffDays(today(),nx.date))})` : "—"}</div>
+        <div class="row" style="margin-top:6px">
+          <button class="btn sm" data-lsail="${f.id}">❤️ Saillie faite</button>
+          ${f.etat==="saillie"?`<button class="btn sm" data-lvide="${f.id}">✋ Palpation : vide</button><button class="btn sm" data-lmb="${f.id}">🐣 Mise bas</button>`:""}
+          ${f.dateMiseBas && !f.sevrageFait && f.etat!=="saillie" ? `<button class="btn sm" data-lsev="${f.id}">🍼 Sevrage fait</button>`:""}
+          <button class="link small" data-ledit2="${f.id}">modifier</button></div></div></div>`; }).join("")
+    : `<div class="empty">Ajoutez vos femelles reproductrices pour recevoir les rappels de saillie, palpation, boîte à nid, mise bas et sevrage.</div>`);
+  $("lapineAdd").onclick = () => editLapine(null);
+}
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-lsail],[data-lvide],[data-lmb],[data-lsev],[data-ledit2]"); if(!b) return;
+  const id = b.dataset.lsail || b.dataset.lvide || b.dataset.lmb || b.dataset.lsev || b.dataset.ledit2;
+  const f = S.lapines.find(x=>x.id===id); if(!f) return;
+  if(b.dataset.ledit2) return editLapine(id);
+  if(b.dataset.lsail) return dateModal(`Saillie de ${f.nom}`, "Date de la saillie", async d => { await S.db.doc("lapines/"+id).update({etat:"saillie", dateSaillie:d, dateRetour:null}); toast("Saillie notée : mise bas prévue le "+frDate(addDays(d,GESTATION))); });
+  if(b.dataset.lvide) return dateModal(`${f.nom} n'est pas pleine`, "Date de la palpation", async d => { await S.db.doc("lapines/"+id).update({etat: f.dateMiseBas && diffDays(f.dateMiseBas,d) < (num(R().lapin.sevrageJours)||35) ? "allaitante" : "vide", dateRetour:addDays(d,1), dateSaillie:null}); toast("À représenter au mâle demain."); });
+  if(b.dataset.lsev) return dateModal(`Sevrage — ${f.nom}`, "Date du sevrage", async d => { await S.db.doc("lapines/"+id).update({sevrageFait:true}); toast("Sevrage noté."); });
+  if(b.dataset.lmb){
+    openModal(`<h3>Mise bas — ${esc(f.nom)}</h3><div class="grid2"><label class="fld">Date<input type="date" id="mbD" value="${today()}"></label><label class="fld">Lapereaux nés vivants<input type="number" inputmode="numeric" id="mbN"></label></div>
+      <p class="small muted">Une nouvelle portée sera créée automatiquement, avec sa date de sortie à ${num(R().lapin.ageSortieJours)||90} jours.</p>
+      <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="mbNo">Annuler</button><button class="btn primary" id="mbY">Enregistrer</button></div>`);
+    $("mbNo").onclick = closeModal;
+    $("mbY").onclick = async () => { if(!needDb()) return; const d=$("mbD").value||today(), n=num($("mbN").value); if(!(n>0)) return toast("Indiquez le nombre de lapereaux.");
+      try{ const ref = await S.db.collection("portees").add({nom:`${f.nom} — ${frDate(d)}`, dateNaissance:d, nbNes:n, nbMorts:0, nbVendus:0, recette:0, frais:[], cloturee:false, lapineId:id, ageSortieJours:null, cree:Date.now()});
+        await S.db.doc("lapines/"+id).update({etat:"allaitante", dateMiseBas:d, dateSaillie:null, dateRetour:null, sevrageFait:false, derniere:ref.id, nbPortees:num(f.nbPortees)+1});
+        closeModal(); toast(`Portée créée : ${n} lapereaux.`); }catch(err){ toast(dbErr(err)); } };
+  }
+});
+function dateModal(titre, label, fn){
+  openModal(`<h3>${esc(titre)}</h3><label class="fld">${esc(label)}<input type="date" id="dmD" value="${today()}"></label>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="dmN">Annuler</button><button class="btn primary" id="dmY">Enregistrer</button></div>`);
+  $("dmN").onclick = closeModal;
+  $("dmY").onclick = async () => { if(!needDb()) return; try{ await fn($("dmD").value||today()); closeModal(); }catch(err){ toast(dbErr(err)); } };
+}
+function editLapine(id){
+  const f = id ? S.lapines.find(x=>x.id===id) : {nom:`Lapine ${S.lapines.length+1}`, etat:"vide", dateSaillie:"", dateMiseBas:""};
+  openModal(`<h3>${id?"Modifier":"Nouvelle femelle"}</h3><div class="grid2">
+    <label class="fld full">Nom<input id="lfN" value="${esc(f.nom)}"></label>
+    <label class="fld full">État<select id="lfE"><option value="vide"${f.etat==="vide"?" selected":""}>Vide (à saillir)</option><option value="saillie"${f.etat==="saillie"?" selected":""}>Saillie (peut-être pleine)</option><option value="allaitante"${f.etat==="allaitante"?" selected":""}>Allaite une portée</option></select></label>
+    <label class="fld">Date de la dernière saillie<input type="date" id="lfS" value="${esc(f.dateSaillie||"")}"></label>
+    <label class="fld">Date de la dernière mise bas<input type="date" id="lfM" value="${esc(f.dateMiseBas||"")}"></label></div>
+    <div class="row" style="margin-top:14px">${id?`<button class="btn danger" id="lfDel">Retirer</button>`:""}<span class="grow"></span><button class="btn" id="lfNo">Annuler</button><button class="btn primary" id="lfY">Enregistrer</button></div>`);
+  $("lfNo").onclick = closeModal;
+  if(id) $("lfDel").onclick = async () => { if(await confirmBox(`Retirer ${f.nom} de l'élevage ?`)) try{ await S.db.doc("lapines/"+id).delete(); }catch(err){ toast(dbErr(err)); } };
+  $("lfY").onclick = async () => { if(!needDb()) return;
+    const d = {nom:$("lfN").value.trim()||"Lapine", etat:$("lfE").value, dateSaillie:$("lfS").value||null, dateMiseBas:$("lfM").value||null};
+    if(d.etat==="saillie" && !d.dateSaillie) return toast("Indiquez la date de la saillie.");
+    try{ if(id) await S.db.doc("lapines/"+id).update(d); else await S.db.collection("lapines").add(Object.assign(d,{cree:Date.now(), nbPortees:0})); closeModal(); toast("Enregistré."); }catch(err){ toast(dbErr(err)); } };
+}
+
+/* =================== LAPINS =================== */
+function renderLapins(){
+  const L = R().lapin;
+  renderLapines();
+  $("lapinParams").innerHTML = `Repas et entretien : <b>${fmt(L.coutJour)}/jour</b>, ${num(L.joursSemaine)} jours sur 7 · reproducteurs : <b>${fmt(L.coutParents)}</b> remboursés sur ${num(L.parentsSurPortees)||1} portée(s) · sortie à <b>${num(L.ageSortieJours)} jours</b> · bénéfice ${num(L.margePct)} % <button class="link" data-goto="reglages">modifier</button>`;
+  const list = [...S.portees].sort((a,b)=>(a.cloturee?1:0)-(b.cloturee?1:0) || (b.dateNaissance||"").localeCompare(a.dateNaissance||""));
+  if(!list.length){ $("portees").innerHTML = `<div class="card empty">Aucune portée.<br>Les portées se créent automatiquement quand vous notez une mise bas dans « Reproduction », ou avec « Nouvelle portée ».</div>`; return; }
+  $("portees").innerHTML = list.map(p => {
+    const c = porteeCalc(p);
+    const pct = Math.max(0, Math.min(100, c.ageJ/c.ageSortie*100));
+    const status = p.cloturee ? `<span class="badge">vendue</span>` : c.restant<0 ? `<span class="badge bad">à sortir depuis ${-c.restant} j</span>` : c.restant<=7 ? `<span class="badge good">prête ${dans(c.restant)}</span>` : `<span class="badge">en croissance</span>`;
+    const vente = c.ventesL.length ? (()=>{ const rec=num(p.recette);
+      return `<div class="calc"><b>Ventes réelles</b><table>${c.ventesL.map(v=>{ const g = num(v.nb)*(num(v.prix)-(num(v.coutUnit)||c.prixMin)); return `<tr><td>${v.date?frDate(v.date):""}</td><td class="n">${num(v.nb)} × ${fmt(v.prix)}</td><td class="n">${fmt(num(v.nb)*num(v.prix))}</td><td class="n ${g<0?"neg":"pos"}">${g<0?"":"+"}${fmt(g)}</td></tr>`; }).join("")}
+        <tr><td colspan="2"><b>Total : ${num(p.nbVendus)} lapin(s)</b></td><td class="n"><b>${fmt(rec)}</b></td><td class="n ${c.gainVentes<0?"neg":"pos"}"><b>${c.gainVentes<0?"":"+"}${fmt(c.gainVentes)}</b></td></tr></table>
+        <span class="small muted">Gain = prix réel − coût par lapin (${fmt(c.prixMin)}).</span></div>`; })() : "";
+    return `<div class="card">
+      <div class="row"><h3 class="grow" style="margin:0">🐇 ${esc(p.nom)}</h3>${status}</div>
+      <div class="sub" style="margin-top:4px">Nés le ${frDateY(p.dateNaissance)} · âge ${ageTxt(c.ageJ)} · <b>${c.vivants}</b> vivant(s) sur ${num(p.nbNes)}${num(p.nbMorts)?` · ${num(p.nbMorts)} mort(s)`:""}</div>
+      ${p.cloturee?"":`<div class="bar"><i style="width:${pct}%"></i></div><div class="small muted">Sortie prévue le <b>${frDateY(c.dateSortie)}</b> (${c.ageSortie} jours) — ${dans(c.restant)}</div>`}
+      <div class="kpis"><div class="kpi"><div class="l">Coût total prévu</div><div class="v">${fmt(c.total)}</div><div class="s">dépensé à ce jour ≈ ${fmt(c.aCeJour)}</div></div>
+        <div class="kpi"><div class="l">Prix minimum / lapin</div><div class="v">${fmt(c.prixMin)}</div><div class="s">pour ne pas perdre d'argent</div></div>
+        <div class="kpi hero"><div class="l">💡 Prix idéal proposé</div><div class="v">${fmt(c.prixIdeal)}</div><div class="s">${c.prixVise && c.prixConseille>c.prixVise ? `votre objectif de ${fmt(c.prixVise)} ne couvre pas encore les frais de cette portée` : c.prixVise ? `votre objectif ; bénéfice ≈ ${fmt(c.prixIdeal-c.prixMin)} par lapin` : `avec ${num(L.margePct)} % de bénéfice`}</div></div>
+        ${c.prixVise ? `<div class="kpi"><div class="l">Au prix visé de ${fmt(c.prixVise)}</div><div class="v ${c.benefVise<0?"neg":"pos"}">${c.benefVise<0?"":"+"}${fmt(c.benefVise)}</div><div class="s">${c.benefVise<0?`perte sur cette portée (${fmt(c.prixVise*c.base)} de ventes)`:`bénéfice sur cette portée (${fmt(c.prixVise-c.prixMin)} par lapin)`}</div></div>` : `<div class="kpi"><div class="l">Prix conseillé / lapin</div><div class="v">${fmt(c.prixConseille)}</div><div class="s">avec ${num(L.margePct)} % de bénéfice</div></div>`}</div>
+      ${c.prixVise && c.benefVise<0 && !p.cloturee && !c.regime ? `<div class="note" style="margin-top:8px">Cette portée paie seule la nourriture et l'entretien de tout l'élevage pendant ${c.ageSortie} jours. Dès que les autres femelles auront mis bas, ces frais seront partagés et chaque portée deviendra rentable à ${fmt(c.prixVise)}.</div>` : ""}
+      <details><summary>Voir le détail du calcul</summary><div class="calc"><table>
+        <tr><td>Part des reproducteurs (${fmt(L.coutParents)} ÷ ${num(L.parentsSurPortees)} portées)</td><td class="n">${fmt(c.partParents)}</td></tr>
+        ${c.regime ? `<tr><td>Repas et entretien : ${fmt(coutLapinRegime())} par lapin (${fmt(lapSemaine()*52)} par an ÷ ${fmtN(lapinPlan().parAn)} lapins par an) × ${c.base} lapin(s)</td><td class="n">${fmt(c.coutMensuel)}</td></tr>`
+        : `<tr><td>Repas et entretien pendant ses ${c.ageSortie} jours d'élevage (${fmt(lapSemaine())}/semaine), partagés chaque jour avec les autres portées présentes selon le nombre de lapins</td><td class="n">${fmt(c.coutMensuel)}</td></tr>`}
+        <tr><td>Frais en plus pour cette portée</td><td class="n">${fmt(c.supp)}</td></tr>
+        <tr><td><b>Coût total</b></td><td class="n"><b>${fmt(c.total)}</b></td></tr>
+        <tr><td>÷ ${c.vivants||num(p.nbNes)-num(p.nbMorts)} lapin(s)</td><td class="n"><b>${fmt(c.prixMin)}</b></td></tr></table></div></details>
+      ${vente}
+      <div class="row" style="margin-top:10px">
+        <button class="btn sm" data-pmort="${p.id}">➖ 1 mort</button>
+        <button class="btn sm" data-pfrais="${p.id}">➕ Frais</button>
+        <button class="btn sm" data-pvente="${p.id}">💰 Vente</button>
+        <span class="grow"></span><button class="btn sm" data-pedit="${p.id}">Modifier</button></div>
+    </div>`;
+  }).join("");
+}
+$("porteeAdd").onclick = () => editPortee(null);
+$("portees").addEventListener("click", async e => {
+  const b = e.target.closest("button"); if(!b) return;
+  if(b.dataset.pedit) editPortee(b.dataset.pedit);
+  if(b.dataset.pmort){ const p = S.portees.find(x=>x.id===b.dataset.pmort); if(!p||!needDb()) return;
+    if(await confirmBox(`Noter 1 lapin mort dans « ${p.nom} » ?`,"Confirmer")) try{ await S.db.doc("portees/"+p.id).update({nbMorts:num(p.nbMorts)+1}); toast("Noté."); }catch(err){ toast(dbErr(err)); } }
+  if(b.dataset.pfrais) fraisPortee(b.dataset.pfrais);
+  if(b.dataset.pvente) ventePortee(b.dataset.pvente);
+});
+function editPortee(id){
+  const p = id ? S.portees.find(x=>x.id===id) : {nom:`Portée ${S.portees.length+1}`, dateNaissance:today(), nbNes:"", nbMorts:0, ageSortieJours:""};
+  openModal(`<h3>${id?"Modifier la portée":"Nouvelle portée"}</h3><div class="grid2">
+    <label class="fld full">Nom<input id="ptNom" value="${esc(p.nom)}"></label>
+    <label class="fld">Date de naissance<input type="date" id="ptDate" value="${esc(p.dateNaissance)}"></label>
+    <label class="fld">Nombre de lapereaux nés<input type="number" inputmode="numeric" id="ptNes" value="${esc(p.nbNes)}"></label>
+    <label class="fld">Morts<input type="number" inputmode="numeric" id="ptMorts" value="${esc(p.nbMorts||0)}"></label>
+    <label class="fld">Âge de sortie (jours) — vide = ${num(R().lapin.ageSortieJours)}<input type="number" inputmode="numeric" id="ptAge" value="${esc(p.ageSortieJours||"")}"></label>
+    ${id?`<label class="fld full"><span><input type="checkbox" id="ptClos" style="width:auto" ${p.cloturee?"checked":""}> Portée terminée (tous vendus)</span></label>`:""}
+  </div><div class="row" style="margin-top:14px">${id?`<button class="btn danger" id="ptDel">Supprimer</button>`:""}<span class="grow"></span><button class="btn" id="ptN">Annuler</button><button class="btn primary" id="ptY">Enregistrer</button></div>`);
+  $("ptN").onclick = closeModal;
+  if(id) $("ptDel").onclick = async () => { if(await confirmBox(`Supprimer « ${p.nom} » ?`)) try{ await S.db.doc("portees/"+id).delete(); toast("Supprimée."); }catch(err){ toast(dbErr(err)); } };
+  $("ptY").onclick = async () => {
+    if(!needDb()) return;
+    const d = {nom:$("ptNom").value.trim()||"Portée", dateNaissance:$("ptDate").value||today(), nbNes:num($("ptNes").value), nbMorts:num($("ptMorts").value), ageSortieJours:num($("ptAge").value)||null};
+    if(!(d.nbNes>0)) return toast("Indiquez le nombre de lapereaux.");
+    try{ if(id){ if($("ptClos")) d.cloturee = $("ptClos").checked; await S.db.doc("portees/"+id).update(d); } else await S.db.collection("portees").add(Object.assign(d,{nbVendus:0, recette:0, frais:[], cloturee:false, cree:Date.now()}));
+      closeModal(); toast("Enregistré."); }catch(err){ toast(dbErr(err),4000); }
+  };
+}
+function fraisPortee(id){
+  const p = S.portees.find(x=>x.id===id); if(!p) return;
+  const fr = p.frais||[];
+  openModal(`<h3>Frais en plus — ${esc(p.nom)}</h3><p class="small muted" style="margin-top:0">Seulement les frais qui ne sont pas déjà dans les ${fmt(R().lapin.coutJour)} par jour (ex. médicament exceptionnel).</p>
+    ${fr.length?`<table>${fr.map((f,i)=>`<tr><td>${frDate(f.date)}</td><td>${esc(f.libelle)}</td><td class="n">${fmt(f.montant)}</td><td><button class="link" data-fdel="${i}">✕</button></td></tr>`).join("")}</table>`:""}
+    <div class="grid3" style="margin-top:10px"><label class="fld">Date<input type="date" id="frDate" value="${today()}"></label><label class="fld">Libellé<input id="frLib"></label><label class="fld">Montant (Ar)<input type="number" inputmode="decimal" id="frMt"></label></div>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="frN">Fermer</button><button class="btn primary" id="frY">Ajouter</button></div>`);
+  $("frN").onclick = closeModal;
+  $("modal").querySelectorAll("[data-fdel]").forEach(b => b.onclick = async () => { const n = fr.filter((_,i)=>i!==+b.dataset.fdel); try{ await S.db.doc("portees/"+id).update({frais:n}); closeModal(); toast("Supprimé."); }catch(err){ toast(dbErr(err)); } });
+  $("frY").onclick = async () => { if(!needDb()) return; const m = num($("frMt").value); if(!(m>0)) return toast("Indiquez un montant.");
+    try{ await S.db.doc("portees/"+id).update({frais:[...fr,{date:$("frDate").value||today(), libelle:$("frLib").value.trim()||"Frais", montant:m}]}); closeModal(); toast("Frais ajouté."); }catch(err){ toast(dbErr(err)); } };
+}
+function ventePortee(id){
+  const p = S.portees.find(x=>x.id===id); if(!p) return; const c = porteeCalc(p);
+  openModal(`<h3>Vente — ${esc(p.nom)}</h3>
+    <div class="kpis" style="margin-top:0"><div class="kpi hero"><div class="l">💡 Prix idéal proposé</div><div class="v">${fmt(c.prixIdeal)}</div><div class="s">par lapin</div></div><div class="kpi"><div class="l">Prix minimum</div><div class="v">${fmt(c.prixMin)}</div><div class="s">en dessous, vous perdez</div></div></div>
+    <div class="grid2"><label class="fld">Date<input type="date" id="vtD" value="${today()}"></label><label class="fld">Nombre de lapins vendus<input type="number" inputmode="numeric" id="vtNb" value="${c.vivants}"></label><label class="fld full">Prix RÉEL de vente par lapin (Ar)<input type="number" inputmode="decimal" id="vtPx" value="${c.prixIdeal}"></label></div>
+    <div class="calc" id="vtInfo"></div>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="vtN">Annuler</button><button class="btn primary" id="vtY">Enregistrer la vente</button></div>`);
+  const upd = () => { const nb=num($("vtNb").value), px=num($("vtPx").value); const ben = (px - c.prixMin)*nb;
+    $("vtInfo").innerHTML = `Recette : <b>${fmt(nb*px)}</b> · gain sur ces lapins : <b class="${ben<0?"neg":"pos"}">${fmt(ben)}</b> (${fmt(px-c.prixMin)} par lapin)${px<c.prixMin?` <span class="badge bad">sous le prix minimum</span>`:px<c.prixIdeal?` <span class="badge warn">sous le prix idéal</span>`:""}`; };
+  $("vtNb").oninput = upd; $("vtPx").oninput = upd; upd();
+  $("vtN").onclick = closeModal;
+  $("vtY").onclick = async () => { if(!needDb()) return; const nb=num($("vtNb").value), px=num($("vtPx").value); if(!(nb>0)) return toast("Nombre invalide.");
+    const reste = c.vivants - nb;
+    const d = $("vtD").value||today(); const hist = [...c.ventesL, {date:d, nb, prix:px, coutUnit:Math.round(c.prixMin)}];
+    try{ await S.db.doc("portees/"+id).update({nbVendus:num(p.nbVendus)+nb, recette:num(p.recette)+nb*px, ventes:hist, cloturee: reste<=0, dateVente:d}); closeModal(); toast(`Vente enregistrée : gain ${fmt((px-c.prixMin)*nb)}`); }catch(err){ toast(dbErr(err)); } };
+}
+
+/* =================== PONDEUSES =================== */
+function renderPondeuses(){
+  const V = R().volaille;
+  const lots = [...S.lots].sort((a,b)=>(a.cloture?1:0)-(b.cloture?1:0) || (b.dateAchat||"").localeCompare(a.dateAchat||""));
+  $("lots").innerHTML = !lots.length ? `<div class="card empty">Aucun lot de poulets.<br>Ajoutez un lot quand vous recevez vos poulets Kombo.</div>` : lots.map(l => {
+    const c = lotCalc(l); const D = lotDates(l);
+    const occ = occurrences(l); const next = occ.filter(o=>!o.fait && !(o.hebdo && o.date < addDays(today(),-1))).slice(0,6); const nbFait = occ.filter(o=>o.fait).length;
+    const pct = c.enPonte ? Math.max(0,Math.min(100,(c.ageJ - D.ponteJ)/c.cycle*100)) : Math.max(0,Math.min(100,(c.ageJ - D.a0)/Math.max(1,D.ponteJ - D.a0)*100));
+    const et = lotEtapes(l).filter(e => e.date >= addDays(today(),-3));
+    const pl = num(V.oeufsPlateau)||30;
+    return `<div class="card">
+      <div class="row"><h3 class="grow" style="margin:0">🐔 ${esc(l.nom)}</h3>${l.cloture?`<span class="badge">réformé</span>`:`<span class="badge ${c.enPonte?"good":""}">${c.enPonte?"en ponte":"croissance"} · ${ageTxt(c.ageJ)}</span>`}</div>
+      <div class="sub" style="margin-top:4px"><b>${c.N}</b> poulet(s) : ${coqsConnus(l)?"":"≈ "}${c.poules} poule(s) + ${c.coqs} coq(s)${coqsConnus(l)?"":" (estimation : la moitié de coqs)"} · arrivés le ${frDateY(l.dateAchat)} à ${num(l.ageAchatSem)} sem.${c.achat?` · achat ${fmt(c.achat)}`:""}${num(l.morts)?` · ${num(l.morts)} mort(s)`:""}${num(l.coqsVendus)?` · ${num(l.coqsVendus)} coq(s) vendu(s)`:""}</div>
+      ${l.cloture?"":`<div class="bar"><i style="width:${pct}%"></i></div><div class="small muted">${c.enPonte?`Réforme prévue le <b>${frDateY(c.dateReforme)}</b> (${num(V.ageReformeSem)} sem.) — ${dans(c.restantReforme)}`:`🥚 Début de ponte prévu le <b>${frDateY(c.datePonte)}</b> (vers ${num(V.ponteDebutSem)} semaines) — ${dans(c.restantPonte)}`}</div>`}
+      ${!c.pk?`<div class="note" style="margin-top:8px">Prix de la provende inconnu : notez un achat de provende ci-dessous pour calculer les coûts.</div>`:""}
+      ${!c.achat?`<div class="note info" style="margin-top:8px">Prix d'achat des poulets non noté : bouton « Achat de poulets » pour l'ajouter.</div>`:""}
+      ${et.length && !l.cloture ? `<div style="margin-top:10px"><div class="small"><b>Calendrier</b></div><table>${et.map(e=>`<tr><td class="small" style="white-space:nowrap">${e.ic} ${frDate(e.date)}<br><span class="muted">${ageTxt(D.a0+diffDays(l.dateAchat,e.date))}</span></td><td class="small"><b>${e.t}</b><br><span class="muted">${e.d}</span></td></tr>`).join("")}</table></div>`:""}
+      <div class="kpis">
+        <div class="kpi"><div class="l">Provende aujourd'hui</div><div class="v">${fmtN(c.N*c.conso/1000,2)} kg</div><div class="s">${fmtN(c.conso)} g par poulet · ${fmtN(c.N*c.conso/3)} g par repas${c.pk?` · ${fmt(c.feedDay)} / jour`:""}</div></div>
+        <div class="kpi"><div class="l">Œufs prévus / jour en ponte</div><div class="v">${fmtN(c.oeufsDay)}</div><div class="s">${c.poules} poules × ${fmtN(num(V.tauxPonte))} %</div></div>
+        <div class="kpi hero"><div class="l">Prix minimum / œuf${c.enPonte?"":" (prévu)"}</div><div class="v">${fmt(c.prixMin)}</div><div class="s">conseillé ${fmt(c.prixConseille)} · plateau de ${pl} : ${fmt(c.prixConseille*pl)}</div></div>
+        <div class="kpi"><div class="l">Prix minimum poule de réforme</div><div class="v">${fmt(c.reformeMin)}</div><div class="s">${c.reformeMin>0?`si l'œuf est vendu ${fmt(c.P)}`:`œufs vendus ${fmt(c.P)} : tout est couvert, la revente est du bénéfice`}</div></div>
+      </div>
+      <details><summary>Voir le détail du calcul</summary><div class="calc"><table>
+        <tr><td>Achat des poulets</td><td class="n">${fmt(c.achat)}</td></tr>
+        <tr><td>Croissance jusqu'à la ponte (provende + salaires et frais du poulailler)</td><td class="n">${fmt(c.croissance)}</td></tr>
+        <tr><td>Vaccins et vitamines</td><td class="n">${fmt(c.soinsTotal)}</td></tr>
+        <tr><td>− Vente des coqs (réelle + estimée à ${fmt(V.prixCoq)})</td><td class="n">−${fmt(c.recCoqs)}</td></tr>
+        ${num(V.valeurReforme)?`<tr><td>− Revente des poules à la réforme</td><td class="n">−${fmt(c.poules*num(V.valeurReforme))}</td></tr>`:""}
+        <tr><td>= à rembourser sur ${c.cycle} jours de ponte</td><td class="n">${fmt(c.amortDay)} / jour</td></tr>
+        <tr><td>Provende en ponte : ${c.poules} × ${fmtN(c.consoPonte)} g × ${fmt(c.pk)}/kg</td><td class="n">${fmt(c.feedPonte)} / jour</td></tr>
+        <tr><td>Salaires et frais du poulailler</td><td class="n">${fmt(c.fixeDay)} / jour</td></tr>
+        <tr><td><b>Coût total en ponte</b></td><td class="n"><b>${fmt(c.coutDay)} / jour</b></td></tr>
+        <tr><td>÷ ${fmtN(c.oeufsDay,1)} œufs par jour</td><td class="n"><b>${fmt(c.prixMin)} / œuf</b></td></tr>
+      </table></div></details>
+      <div style="margin-top:10px"><div class="small"><b>Prochains soins</b> <span class="muted">(${nbFait} fait(s))</span></div>
+      ${!R().programme.length ? `<div class="small muted">Aucun programme : ajoutez-le dans <button class="link" data-goto="reglages">Réglages</button>.</div>` :
+        next.length ? `<table>${next.map(o=>{ const d=diffDays(today(),o.date); return `<tr><td class="small">${frDate(o.date)}<br><span class="muted">${ageTxt(o.age)}</span></td><td class="small">${typeLabel(o.item.type)} : ${esc(o.item.produit)}${o.item.mode?`<br><span class="muted">${esc(o.item.mode)}</span>`:""}</td><td class="n">${d<0?`<span class="badge bad">retard</span>`:d<=3?`<span class="badge warn">${dans(d)}</span>`:""} <button class="btn sm" data-soin="${o.id}">Fait</button></td></tr>`; }).join("")}</table>` : `<div class="small muted">Tous les soins du programme sont faits.</div>`}</div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn sm" data-lachat="${l.id}">➕ Achat de poulets</button>
+        <button class="btn sm" data-lmort="${l.id}">➖ 1 mort</button>
+        <button class="btn sm" data-lcoq="${l.id}">🐓 Coqs</button>
+        <button class="btn sm" data-lref="${l.id}">Réforme</button>
+        <span class="grow"></span><button class="btn sm" data-ledit="${l.id}">Modifier</button></div>
+    </div>`; }).join("");
+  renderRation(); renderGuide();
+
+  // Provende
+  const pe = provendeEtat();
+  $("provendeInfo").innerHTML = !pe.hens ? `<div class="small muted">Ajoutez un lot de poules pour calculer les besoins.</div>` :
+    `<div class="kpis" style="margin-top:0"><div class="kpi"><div class="l">Besoin par semaine</div><div class="v">${fmtN(pe.semaineKg,1)} kg</div><div class="s">${fmtN(pe.semaineKg/50,1)} sac(s) de 50 kg · ${fmtN(pe.besoinJourKg,1)} kg / jour</div></div>
+     <div class="kpi"><div class="l">Prochain achat</div><div class="v">${pe.last?frDate(pe.prochain):"maintenant"}</div><div class="s">${pe.last?dans(pe.enJours):"aucun achat noté"}</div></div>
+     <div class="kpi"><div class="l">Stock estimé</div><div class="v">${pe.stock===null?"–":fmtN(pe.stock,1)+" kg"}</div><div class="s">${pe.joursStock===null?"":`pour ${pe.joursStock} jour(s)`}</div></div></div>
+     ${prixKg()?`<div class="small muted">Prix actuel : ${fmt(prixKg())} / kg · coût de la semaine ≈ ${fmt(pe.coutSemaine)}</div>`:""}`;
+  const ph = [...S.provende].sort((a,b)=>(b.date||"").localeCompare(a.date||"")).slice(0,10);
+  $("pvHist").innerHTML = ph.length ? `<table><tr><th>Date</th><th class="n">Kg</th><th class="n">Montant</th><th class="n">Ar/kg</th><th></th></tr>${ph.map(x=>`<tr><td>${frDate(x.date)}</td><td class="n">${fmtN(x.kg,1)}</td><td class="n">${fmt(x.montant)}</td><td class="n">${num(x.kg)?fmt(num(x.montant)/num(x.kg)):"–"}</td><td><button class="link" data-pvdel="${x.id}">✕</button></td></tr>`).join("")}</table>` : "";
+
+  // Œufs
+  const r7 = [addDays(today(),-6), today()];
+  const o7 = S.oeufs.filter(o=>o.date>=r7[0] && o.date<=r7[1]);
+  const tot7 = o7.reduce((s,o)=>s+num(o.nombre),0); const hens = totalHens();
+  const taux = o7.length && hens ? tot7/(o7.length*hens)*100 : null;
+  $("oeInfo").innerHTML = o7.length ? `<div class="small">7 derniers jours : <b>${fmtN(tot7)}</b> œufs sur ${o7.length} jour(s) noté(s) · taux de ponte réel <b class="${taux<num(V.tauxPonte)?"neg":"pos"}">${fmtN(taux,1)} %</b> (prévu ${fmtN(num(V.tauxPonte))} %)</div>` : `<div class="small muted">Aucun ramassage noté cette semaine.</div>`;
+}
+function renderRation(){
+  const lots = activeLots(); if(!lots.length){ $("ration").innerHTML = ""; return; }
+  const V = R().volaille; const fs = num(V.formuleSemouleKg)||15, fp = num(V.formuleProvendeKg)||10; const ps = fs/(fs+fp), pp = fp/(fs+fp);
+  const rows = lots.map(l => { const c = lotCalc(l); return {l, c, g:c.N*c.conso}; });
+  const g = rows.reduce((s,r)=>s+r.g,0); const rep = g/3;
+  $("ration").innerHTML = `<h3>🍽️ Repas du jour (3 repas : matin, midi, soir)</h3>
+    <table>${rows.map(r=>`<tr><td class="small">${esc(r.l.nom)} — ${r.c.N} poulets de ${ageTxt(r.c.ageJ)}</td><td class="n small">${fmtN(r.c.conso)} g / poulet / jour</td><td class="n small"><b>${fmtN(r.g/1000,2)} kg / jour</b></td></tr>`).join("")}</table>
+    <div class="kpis"><div class="kpi hero"><div class="l">Chaque repas</div><div class="v">${fmtN(rep)} g</div><div class="s">pour tout le lot · ${fmtN(g/1000,2)} kg par jour</div></div>
+      <div class="kpi"><div class="l">Option 1 : Kombo KB10 seule</div><div class="v">${fmtN(rep)} g</div><div class="s">par repas · ${fmtN(g*7/1000,1)} kg par semaine</div></div>
+      <div class="kpi"><div class="l">Option 2 : formule (${fs} kg semoule + ${fp} kg KB10)</div><div class="v">${fmtN(rep*ps)} g + ${fmtN(rep*pp)} g</div><div class="s">semoule + KB10 par repas · par semaine : ${fmtN(g*7*ps/1000,1)} kg de semoule et ${fmtN(g*7*pp/1000,1)} kg de KB10</div></div></div>
+    <div class="small">Pour préparer la formule : mélangez ${fs} kg de semoule avec ${fp} kg de provende KB10 (un mélange de ${fs+fp} kg dure environ ${fmtN((fs+fp)*1000/Math.max(1,g))} jours).</div>
+    <p class="small muted" style="margin:6px 0 0">Quantité actuelle : environ 1 kg par jour pour le lot (votre chiffre). Les quantités des âges suivants sont des estimations : quand les poulets mangent plus, corrigez la ligne de leur âge dans Réglages.</p>`;
+}
+function renderGuide(){
+  const lots = activeLots(); const V = R().volaille;
+  $("komboGuide").innerHTML = `<h3>📖 Guide Kombo LFL</h3>
+    <div class="small" style="line-height:1.6">
+    <b>Programme de soins</b><br>
+    💊 <b>Anticoccidiose</b> (ody kakana) : 2 jours de suite (lundi 14 et mardi 15 décembre), puis tous les 2 mois.<br>
+    💊 <b>Vitamines</b> : 3 jours de suite (depuis le 11 décembre), puis ${num(V.vitApresVaccin)||3} jours après chaque vaccin.<br>
+    💉 <b>Vaccin anti-barika</b> : le 9 janvier 2027, puis tous les 2 mois.<br>
+    🍽️ 3 repas par jour : matin, midi, soir. Environ 1 kg par jour pour le lot : Kombo KB10 seule, ou la formule ${num(V.formuleSemouleKg)||15} kg de semoule + ${num(V.formuleProvendeKg)||10} kg de KB10.<br>
+    <div class="sep"></div>
+    <b>Grandes étapes</b> (modifiables dans Réglages)<br>
+    👀 vers 8 semaines : reconnaître les coqs (crête plus grande et plus rouge) et les compter.<br>
+    🐓 vers ${num(V.venteCoqsSem)} semaines : vendre les coqs.<br>
+    🪺 vers ${num(V.ponteDebutSem)-2} semaines : installer les pondoirs (1 pour 4 à 5 poules).<br>
+    🥚 vers <b>${num(V.ponteDebutSem)} semaines (≈ 5 mois)</b> : premiers œufs${lots.length?` — pour « ${esc(lots[0].nom)} » : <b>${frDateY(lotDates(lots[0]).datePonte)}</b>`:""}. La ponte monte ensuite pendant 1 à 2 mois.<br>
+    <div class="sep"></div>
+    <b>Conseils</b><br>
+    💧 Eau propre tous les jours ; préparez l'eau aux vitamines ou à l'anticoccidien le jour même.<br>
+    🧹 Litière sèche, poulailler aéré mais sans courant d'air ; 4 à 5 poulets par m² au maximum.<br>
+    💉 Demandez à LFL si les poulets sont déjà vaccinés contre la maladie de Newcastle (ramoletaka) et quand faire les rappels : c'est la maladie la plus dangereuse pour les poules à Madagascar.<br>
+    ❓ Demandez aussi à LFL s'il faut continuer l'anticoccidiose tous les 2 mois quand les poules pondent (certains produits imposent de ne pas consommer les œufs pendant le traitement).<br>
+    🤒 Isolez tout poulet malade ou qui ne mange pas, et notez les morts dans l'application.<br>
+    ⚠️ Âge de ponte et taux de ponte (${fmtN(num(V.tauxPonte))} %) : estimations pour une race à double usage, à confirmer avec LFL.
+    </div>`;
+}
+function coqLot(id){
+  const l = S.lots.find(x=>x.id===id); if(!l) return; const c = lotCalc(l);
+  openModal(`<h3>Coqs — ${esc(l.nom)}</h3>
+    <p class="small muted" style="margin-top:0">Vers 8 semaines, les coqs ont une crête et des barbillons plus grands et plus rouges. Notez combien il y en a : l'application recalcule le nombre de poules et d'œufs prévus.</p>
+    <label class="fld">Nombre total de coqs dans le lot<input type="number" inputmode="numeric" id="cqNb" value="${coqsConnus(l)?esc(l.nbCoqs):""}" placeholder="estimation actuelle : ${c.coqs}"></label>
+    <div class="sep"></div><b class="small">Vente de coqs</b>
+    <div class="grid2" style="margin-top:6px"><label class="fld">Coqs vendus<input type="number" inputmode="numeric" id="cqV"></label><label class="fld">Prix par coq (Ar)<input type="number" inputmode="decimal" id="cqPx" value="${num(R().volaille.prixCoq)||""}"></label></div>
+    ${num(l.coqsVendus)?`<p class="small muted">Déjà vendus : ${num(l.coqsVendus)} coq(s) pour ${fmt(l.recetteCoqs)}.</p>`:""}
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="cqN">Annuler</button><button class="btn primary" id="cqY">Enregistrer</button></div>`);
+  $("cqN").onclick = closeModal;
+  $("cqY").onclick = async () => { if(!needDb()) return; const d = {};
+    if($("cqNb").value!=="") d.nbCoqs = num($("cqNb").value);
+    const v = num($("cqV").value); if(v>0){ d.coqsVendus = num(l.coqsVendus)+v; d.recetteCoqs = num(l.recetteCoqs)+v*num($("cqPx").value); if(!coqsConnus(l) && d.nbCoqs===undefined) d.nbCoqs = v; }
+    if(!Object.keys(d).length) return closeModal();
+    try{ await S.db.doc("lots/"+id).update(d); closeModal(); toast("Enregistré."); }catch(err){ toast(dbErr(err)); } };
+}
+$("lotAdd").onclick = () => editLot(null);
+$("lots").addEventListener("click", async e => {
+  const b = e.target.closest("button"); if(!b) return;
+  if(b.dataset.ledit) editLot(b.dataset.ledit);
+  if(b.dataset.lachat) achatLot(b.dataset.lachat);
+  if(b.dataset.lref) reformeLot(b.dataset.lref);
+  if(b.dataset.lcoq) coqLot(b.dataset.lcoq);
+  if(b.dataset.lmort){ const l = S.lots.find(x=>x.id===b.dataset.lmort); if(!l||!needDb()) return;
+    if(await confirmBox(`Noter 1 poulet mort dans « ${l.nom} » ?`,"Confirmer")) try{ await S.db.doc("lots/"+l.id).update({morts:num(l.morts)+1}); toast("Noté."); }catch(err){ toast(dbErr(err)); } }
+});
+function editLot(id){
+  const l = id ? S.lots.find(x=>x.id===id) : {nom:`Kombo LFL — lot ${S.lots.length+1}`, dateAchat:today(), ageAchatSem:4, morts:0};
+  openModal(`<h3>${id?"Modifier le lot":"Nouveau lot de poulets Kombo"}</h3><div class="grid2">
+    <label class="fld full">Nom<input id="ltNom" value="${esc(l.nom)}"></label>
+    <label class="fld">Date d'arrivée<input type="date" id="ltDate" value="${esc(l.dateAchat)}"></label>
+    <label class="fld">Âge à l'arrivée (semaines)<input type="number" inputmode="numeric" id="ltAge" value="${esc(l.ageAchatSem)}"></label>
+    ${id?`<label class="fld">Morts<input type="number" inputmode="numeric" id="ltMorts" value="${esc(l.morts||0)}"></label>`:`<label class="fld">Nombre de poulets<input type="number" inputmode="numeric" id="ltNb"></label><label class="fld">Prix par poulet (Ar)<input type="number" inputmode="decimal" id="ltPx"></label>`}
+  </div><div class="row" style="margin-top:14px">${id?`<button class="btn danger" id="ltDel">Supprimer</button>`:""}<span class="grow"></span><button class="btn" id="ltN">Annuler</button><button class="btn primary" id="ltY">Enregistrer</button></div>`);
+  $("ltN").onclick = closeModal;
+  if(id) $("ltDel").onclick = async () => { if(await confirmBox(`Supprimer « ${l.nom} » ?`)) try{ await S.db.doc("lots/"+id).delete(); toast("Supprimé."); }catch(err){ toast(dbErr(err)); } };
+  $("ltY").onclick = async () => { if(!needDb()) return;
+    const d = {nom:$("ltNom").value.trim()||"Lot", dateAchat:$("ltDate").value||today(), ageAchatSem:num($("ltAge").value)};
+    try{ if(id){ d.morts = num($("ltMorts").value); await S.db.doc("lots/"+id).update(d); }
+      else { const nb=num($("ltNb").value); if(!(nb>0)) return toast("Indiquez le nombre de poulets.");
+        await S.db.collection("lots").add(Object.assign(d,{race:"Kombo LFL", achats:[{date:d.dateAchat, nombre:nb, prixUnitaire:num($("ltPx").value)}], morts:0, nbCoqs:null, coqsVendus:0, recetteCoqs:0, cloture:false, cree:Date.now()})); }
+      closeModal(); toast("Enregistré."); }catch(err){ toast(dbErr(err),4000); } };
+}
+function achatLot(id){
+  const l = S.lots.find(x=>x.id===id); if(!l) return; const a = l.achats||[];
+  openModal(`<h3>Achats de poulets — ${esc(l.nom)}</h3>
+    <table><tr><th>Date</th><th class="n">Nombre</th><th class="n">Prix / poulet</th><th class="n">Total</th><th></th></tr>${a.map((x,i)=>`<tr><td>${frDate(x.date)}</td><td class="n">${num(x.nombre)}</td><td class="n">${fmt(x.prixUnitaire)}</td><td class="n">${fmt(num(x.nombre)*num(x.prixUnitaire))}</td><td><button class="link" data-adel="${i}">✕</button></td></tr>`).join("")}</table>
+    <p class="small muted">Pour corriger le prix d'un achat, supprimez la ligne (✕) et ajoutez-la de nouveau. Pour des poulets d'un autre âge, créez plutôt un nouveau lot.</p>
+    <div class="grid3"><label class="fld">Date<input type="date" id="aDate" value="${today()}"></label><label class="fld">Nombre<input type="number" inputmode="numeric" id="aNb"></label><label class="fld">Prix / poulet (Ar)<input type="number" inputmode="decimal" id="aPx"></label></div>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="aN">Fermer</button><button class="btn primary" id="aY">Ajouter l'achat</button></div>`);
+  $("aN").onclick = closeModal;
+  $("modal").querySelectorAll("[data-adel]").forEach(b => b.onclick = async () => { const n=a.filter((_,i)=>i!==+b.dataset.adel); try{ await S.db.doc("lots/"+id).update({achats:n}); closeModal(); toast("Supprimé."); }catch(err){ toast(dbErr(err)); } });
+  $("aY").onclick = async () => { if(!needDb()) return; const nb=num($("aNb").value); if(!(nb>0)) return toast("Indiquez le nombre.");
+    try{ await S.db.doc("lots/"+id).update({achats:[...a,{date:$("aDate").value||today(), nombre:nb, prixUnitaire:num($("aPx").value)}]}); closeModal(); toast("Achat ajouté."); }catch(err){ toast(dbErr(err)); } };
+}
+function reformeLot(id){
+  const l = S.lots.find(x=>x.id===id); if(!l) return; const c = lotCalc(l);
+  openModal(`<h3>Réforme — ${esc(l.nom)}</h3><p class="small muted" style="margin-top:0">Prix minimum par poule : <b>${fmt(c.reformeMin)}</b> (si les œufs sont vendus ${fmt(c.P)}).</p>
+    <div class="grid2"><label class="fld">Poules vendues<input type="number" inputmode="numeric" id="rfNb" value="${c.N}"></label><label class="fld">Prix par poule (Ar)<input type="number" inputmode="decimal" id="rfPx" value="${Math.ceil(c.reformeMin/500)*500}"></label></div>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="rfN">Annuler</button><button class="btn primary" id="rfY">Enregistrer</button></div>`);
+  $("rfN").onclick = closeModal;
+  $("rfY").onclick = async () => { if(!needDb()) return; const nb=num($("rfNb").value), px=num($("rfPx").value);
+    try{ await S.db.doc("lots/"+id).update({nbReformees:num(l.nbReformees)+nb, recetteReforme:num(l.recetteReforme)+nb*px, cloture: c.N-nb<=0, dateReforme:today()}); closeModal(); toast("Réforme enregistrée."); }catch(err){ toast(dbErr(err)); } };
+}
+$("pvAdd").onclick = async () => { if(!needDb()) return; const kg=num($("pvKg").value), mt=num($("pvMontant").value); if(!(kg>0)) return toast("Indiquez la quantité en kg.");
+  try{ await S.db.collection("provende").add({date:$("pvDate").value||today(), kg, montant:mt, cree:Date.now()}); $("pvKg").value=""; $("pvMontant").value=""; toast("Achat de provende noté."); }catch(err){ toast(dbErr(err)); } };
+$("pvHist").addEventListener("click", async e => { const b = e.target.closest("[data-pvdel]"); if(!b) return; if(await confirmBox("Supprimer cet achat de provende ?")) try{ await S.db.doc("provende/"+b.dataset.pvdel).delete(); }catch(err){ toast(dbErr(err)); } });
+$("oeAdd").onclick = async () => { if(!needDb()) return; const nb=num($("oeNb").value); const d=$("oeDate").value||today();
+  try{ await S.db.doc("oeufs/"+d).set({date:d, nombre:nb}); $("oeNb").value=""; toast("Ramassage noté."); }catch(err){ toast(dbErr(err)); } };
+
+/* =================== RÉGLAGES =================== */
+const KEYS = ["ferme.salaires","lapin.coutJour","lapin.prixVise","lapin.coutParents","lapin.parentsSurPortees","lapin.ageSortieJours","lapin.margePct","lapin.arrondi",
+  "volaille.fraisMensuels","volaille.tauxPonte","volaille.consoGJour","volaille.prixKg","volaille.ageReformeSem","volaille.valeurReforme","volaille.soinsParPoule","volaille.margePct","volaille.prixOeufPratique","volaille.oeufsPlateau","volaille.ponteDebutSem","volaille.venteCoqsSem","volaille.prixCoq","volaille.vitApresVaccin","volaille.formuleSemouleKg","volaille.formuleProvendeKg"];
+function renderReglages(){
+  document.querySelectorAll("[data-k]").forEach(inp => { if(document.activeElement===inp) return; const [g,k]=inp.dataset.k.split("."); const v=R()[g][k]; inp.value = v===null||v===undefined||(k==="prixOeufPratique"&&!v) ? "" : v; });
+  $("ficheSrc").textContent = R().ficheSource ? "Dernière fiche : "+R().ficheSource : "";
+  if(!S.progDraft || !$("progTable").dataset.dirty) S.progDraft = JSON.parse(JSON.stringify(R().programme||[]));
+  renderProg();
+  const ct = R().conso||[];
+  $("consoTable").innerHTML = ct.length ? `<div class="small"><b>Consommation de provende (fiche)</b></div><table>${ct.map(c=>`<tr><td class="small">${num(c.deSem)} à ${num(c.aSem)||"…"} sem.</td><td class="n small">${fmtN(c.gJour)} g / jour</td></tr>`).join("")}</table><button class="link small" id="consoClear">Effacer et utiliser la valeur unique des réglages</button>` : "";
+  if($("consoClear")) $("consoClear").onclick = () => saveReg({conso:[]});
+}
+let regT;
+document.querySelectorAll("[data-k]").forEach(inp => inp.addEventListener("change", () => {
+  clearTimeout(regT); regT = setTimeout(async () => {
+    const next = JSON.parse(JSON.stringify(S.reg));
+    document.querySelectorAll("[data-k]").forEach(i => { const [g,k]=i.dataset.k.split("."); next[g][k] = i.dataset.str ? i.value : i.value==="" ? (k==="prixOeufPratique"?0:DEFAULTS[g][k]) : num(i.value); });
+    if(await saveReg(next)) toast("Réglages enregistrés.");
+  }, 300);
+}));
+const TYPES = [["vaccin","Vaccin"],["vitamine","Vitamines"],["anticoccidien","Anticoccidien"],["deparasitage","Déparasitage"],["autre","Autre"]];
+function renderProg(){
+  const P = S.progDraft||[];
+  $("progTable").innerHTML = P.length ? `<table class="prog"><tr><th style="width:80px">À partir de l'âge (j)</th><th style="width:80px">Durée (j)</th><th style="width:80px">Répéter (j)</th><th style="width:110px">Jours fixes</th><th style="width:120px">Type</th><th>Produit</th><th>Mode / remarque</th><th></th></tr>${P.map((it,i)=>`<tr data-i="${i}">
+    <td><input type="number" inputmode="numeric" data-f="ageJours" value="${esc(it.ageJours)}"><div class="small muted">${ageTxt(num(it.ageJours))}</div></td>
+    <td><input type="number" inputmode="numeric" data-f="dureeJours" value="${esc(it.dureeJours||1)}"></td>
+    <td><input type="number" inputmode="numeric" data-f="repeterJours" value="${esc(it.repeterJours||0)}"></td>
+    <td><input data-f="joursTxt" placeholder="ex. lun" value="${esc(it.joursTxt ?? joursTxt(it.jours))}"></td>
+    <td><select data-f="type">${TYPES.map(([v,l])=>`<option value="${v}"${it.type===v?" selected":""}>${l}</option>`).join("")}</select></td>
+    <td><input data-f="produit" value="${esc(it.produit)}"></td><td><input data-f="mode" value="${esc(it.mode)}"></td>
+    <td><button class="link" data-pdel="${i}">✕</button></td></tr>`).join("")}</table>` : `<div class="empty">Aucun soin programmé. Lisez la fiche technique ou ajoutez des lignes.</div>`;
+}
+$("progTable").addEventListener("input", e => { const tr=e.target.closest("tr[data-i]"); if(!tr) return; const it = S.progDraft[+tr.dataset.i]; const f = e.target.dataset.f;
+  if(f==="joursTxt"){ it.joursTxt = e.target.value; it.jours = parseJours(e.target.value); }
+  else it[f] = f==="ageJours"||f==="repeterJours"||f==="dureeJours" ? num(e.target.value) : e.target.value;
+  $("progTable").dataset.dirty="1"; });
+$("progTable").addEventListener("click", e => { const b=e.target.closest("[data-pdel]"); if(!b) return; S.progDraft.splice(+b.dataset.pdel,1); $("progTable").dataset.dirty="1"; renderProg(); });
+$("progAdd").onclick = () => { S.progDraft.push({id:rid(), ageJours:"", repeterJours:0, type:"vaccin", produit:"", mode:""}); $("progTable").dataset.dirty="1"; renderProg(); };
+$("progSave").onclick = async () => {
+  const P = S.progDraft.filter(it => String(it.produit).trim() || num(it.ageJours)).map(it => { const o = Object.assign({id:it.id||rid()}, it); delete o.joursTxt; o.jours = Array.isArray(o.jours) ? o.jours : []; return o; }).sort((a,b)=>num(a.ageJours)-num(b.ageJours));
+  if(await saveReg({programme:P})){ delete $("progTable").dataset.dirty; S.progDraft=null; toast("Programme enregistré."); renderAll(); }
+};
+function rid(){ return Math.random().toString(36).slice(2,9); }
+
+/* ---------- Lecture de la fiche technique ---------- */
+const FICHE_PROMPT = `Les images sont des photos de la FICHE TECHNIQUE d'un fournisseur de poulets Kombo LFL (race améliorée à double usage : œufs et viande), utilisée par un éleveur à Madagascar.
+Extrais les informations utiles et réponds uniquement avec ce JSON :
+{"souche":"nom ou vide",
+ "ageReformeSem": nombre ou null,
+ "tauxPonteMoyen": nombre en % ou null,
+ "consoParAge":[{"deSem":nombre,"aSem":nombre,"gJour":nombre}],
+ "consoMoyenneGJour": nombre ou null,
+ "programme":[{"ageJours":nombre,"repeterJours":nombre ou 0,"type":"vaccin|vitamine|deparasitage|autre","produit":"nom du vaccin ou produit","mode":"mode d'administration et remarque courte"}],
+ "remarques":"en français, court : ce qui est illisible ou incertain"}
+Règles :
+- Convertis les âges en JOURS d'âge de la poule (semaine 1 = jour 0 ; semaine N = (N-1)×7 ; "J10" = 10 ; "S8" = 49).
+- Pour un traitement sur plusieurs jours (ex. vitamines J1 à J3), mets l'âge du premier jour et précise la durée dans "mode".
+- Pour un rappel régulier (ex. vitamines toutes les 4 semaines, déparasitage tous les 2 mois), mets repeterJours (28, 60…).
+- consoParAge : consommation d'aliment en grammes par poule et par jour, par tranche d'âge en semaines, seulement si la fiche la donne.
+- N'invente rien : si une information n'est pas sur la fiche, mets null ou une liste vide.`;
+$("ficheIn").addEventListener("change", async e => {
+  const files = [...e.target.files].slice(0, S.imgMax||1); e.target.value = "";
+  if(!files.length) return; if(!S.sample || !S.imgMax) return toast("Lecture de photo indisponible ici.");
+  $("ficheStatus").innerHTML = `<p class="small"><span class="spin"></span>Lecture de la fiche… (jusqu'à une minute). La première fois, claude.ai demande l'autorisation d'utiliser l'IA.</p>`;
+  try {
+    const r = await S.sample.json(FICHE_PROMPT, {images:files, modelTier:"default"});
+    $("ficheStatus").innerHTML = "";
+    showFiche(r || {});
+  } catch(err){
+    const c = err && err.code;
+    $("ficheStatus").innerHTML = `<div class="note err">${c==="not_granted"||c==="sampling_disabled"?"L'IA n'est pas autorisée pour cette page.":c==="rate_limited"?"Trop de demandes : réessayez plus tard.":c==="cancelled"?"Annulé.":"La fiche n'a pas pu être lue. Essayez une photo plus nette, bien éclairée et prise de face."}</div>`;
+  }
+});
+function showFiche(r){
+  const prog = (Array.isArray(r.programme)?r.programme:[]).map(p => ({id:rid(), ageJours:num(p.ageJours), repeterJours:num(p.repeterJours), type:["vaccin","vitamine","deparasitage"].includes(p.type)?p.type:"autre", produit:String(p.produit||""), mode:String(p.mode||"")})).sort((a,b)=>a.ageJours-b.ageJours);
+  const conso = (Array.isArray(r.consoParAge)?r.consoParAge:[]).filter(c=>num(c.gJour)>0).map(c=>({deSem:num(c.deSem), aSem:num(c.aSem)||999, gJour:num(c.gJour)}));
+  openModal(`<h3>Fiche lue${r.souche?` — ${esc(r.souche)}`:""}</h3>
+    ${r.remarques?`<div class="note">🔎 ${esc(r.remarques)}</div>`:""}
+    <table>
+      <tr><td>Âge de réforme</td><td class="n">${r.ageReformeSem?num(r.ageReformeSem)+" sem.":"non trouvé"}</td><td><input type="checkbox" id="fAge" style="width:auto" ${r.ageReformeSem?"checked":"disabled"}></td></tr>
+      <tr><td>Taux de ponte moyen</td><td class="n">${r.tauxPonteMoyen?fmtN(num(r.tauxPonteMoyen),1)+" %":"non trouvé"}</td><td><input type="checkbox" id="fTaux" style="width:auto" ${r.tauxPonteMoyen?"":"disabled"}></td></tr>
+      <tr><td>Consommation moyenne</td><td class="n">${r.consoMoyenneGJour?fmtN(num(r.consoMoyenneGJour))+" g/jour":"non trouvée"}</td><td><input type="checkbox" id="fConsoM" style="width:auto" ${r.consoMoyenneGJour?"checked":"disabled"}></td></tr>
+      <tr><td>Consommation par âge</td><td class="n">${conso.length} tranche(s)</td><td><input type="checkbox" id="fConso" style="width:auto" ${conso.length?"checked":"disabled"}></td></tr>
+    </table>
+    <p class="small muted">Le taux de ponte n'est pas coché : vous avez choisi ${fmtN(num(R().volaille.tauxPonte))} % pour le calcul du prix. Cochez-le pour utiliser celui de la fiche.</p>
+    <div class="small" style="margin-top:8px"><b>Programme de soins : ${prog.length} ligne(s)</b></div>
+    ${prog.length?`<div class="tbl-wrap"><table>${prog.map(p=>`<tr><td class="small">${ageTxt(p.ageJours)}${p.repeterJours?`<br><span class="muted">puis tous les ${p.repeterJours} j</span>`:""}</td><td class="small">${typeLabel(p.type)}</td><td class="small">${esc(p.produit)}<br><span class="muted">${esc(p.mode)}</span></td></tr>`).join("")}</table></div>`:""}
+    <div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" id="fN">Annuler</button>${prog.length&&R().programme.length?`<button class="btn" id="fAdd">Ajouter au programme</button>`:""}<button class="btn primary" id="fY">${R().programme.length&&prog.length?"Remplacer le programme":"Appliquer"}</button></div>`);
+  $("fN").onclick = closeModal;
+  const apply = async (mode) => {
+    const next = JSON.parse(JSON.stringify(S.reg));
+    if($("fAge").checked) next.volaille.ageReformeSem = num(r.ageReformeSem);
+    if($("fTaux").checked) next.volaille.tauxPonte = num(r.tauxPonteMoyen);
+    if($("fConsoM").checked) next.volaille.consoGJour = num(r.consoMoyenneGJour);
+    if($("fConso").checked) next.conso = conso;
+    if(prog.length) next.programme = mode==="add" ? [...next.programme, ...prog].sort((a,b)=>num(a.ageJours)-num(b.ageJours)) : prog;
+    next.ficheSource = (r.souche ? r.souche+" · " : "") + frDateY(today());
+    if(await saveReg(next)){ S.progDraft=null; delete $("progTable").dataset.dirty; closeModal(); toast("Fiche appliquée."); renderAll(); }
+  };
+  $("fY").onclick = () => apply("replace"); if($("fAdd")) $("fAdd").onclick = () => apply("add");
+}
+</script>
+</body>
+</html>
